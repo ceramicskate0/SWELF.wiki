@@ -15,13 +15,13 @@ Any combination of the following as long as they are in order.
 ** example:** powershell.exe,microsoft-windows-sysmon/operational,1 
 (This will be used to search microsoft-windows-sysmon/operational logs for cmd.exe with event id 1)
 
-**example:** ~microsoft-windows-sysmon/operational~1
+**example:** "Tilde Char"microsoft-windows-sysmon/operational~1
 (Return all event id 1 in sysmon log)
  
-** example:** cmd.exe~microsoft-windows-sysmon/operational 
+** example:** cmd.exe"Tilde Char"microsoft-windows-sysmon/operational 
  (This will be used to search microsoft-windows-sysmon/operational logs for cmd.exe)
  
-** example:** cmd.exe~microsoft-windows-powershell/operational 
+** example:** cmd.exe"Tilde Char"microsoft-windows-powershell/operational 
  (This will be used to search microsoft-windows-sysmon/operational logs)
  
 ** example:** has been restricted by your Administrator by location with policy rule 
