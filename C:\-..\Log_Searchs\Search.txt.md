@@ -54,10 +54,10 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
  
 **example:** regex:\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b
       
-**example:**count:;:8
+**example:** count:;:8
  
 **example:** eventdata_length:9000
  
-**example**(Only works for Sysmon and Windows Powershell Logs): commandline_length:500
+**example** (Only works for Sysmon and Windows Powershell Logs): commandline_length:500
  
-**example**(Only works for Sysmon and Windows Powershell Logs):commandline_contains:<script>
+**example** (Only works for Sysmon and Windows Powershell Logs):commandline_contains:<script>
