@@ -1,13 +1,13 @@
-## Search Commands:
+## Searching:
 
-### Command Summary:
+### Command Change Summary:
 Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. 
 
 ## Notes:
 ~ is "Tilde Char".
 App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search.
 
-## General Searching:
+# General Searching:
 Any combination of the following as long as they are in order.
 
  {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde Char" {EventLogName} "Tilde Char" {EventID}
@@ -37,7 +37,7 @@ Any combination of the following as long as they are in order.
 {Search Commands in v 0.1.0.9}/{Search Term} "Tilde char" {EventLogName}  "Tilde char" {EventID}
 
 
-## Search Commands Syntax:
+# Search Commands:
 eventdata_length':'{Minimum chars in eventlog event data section (does this by counting chars in the entire EventData Part of any eventlog)}
 
 ## List Of Search Commands:
