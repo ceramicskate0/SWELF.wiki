@@ -1,0 +1,8 @@
+# Steps:
+1. Download app latest [Release]((https://github.com/ceramicskate0/SWELF/releases))
+
+2. Place the exe in a directory you want it to run from. (Program files (recommended), appdata, your desktop) (it must stay there for its lifetime)
+
+3. Now you have options. Double click the app and run it one time to have it build out its default config (default depends on version) **OR ** place the directories and files located in repo's [Example](https://github.com/ceramicskate0/SWELF/tree/master/examples)folder in the same dir as the app.
+
+4. App has not visual output so any errors it has will be logged to its "SWELF_Logs" folder into a log file and/or its own Windows Eventlog. (The app will manage the max size of the local text log file, which varies based on drive size for the drive the app is in)
