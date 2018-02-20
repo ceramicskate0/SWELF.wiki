@@ -15,3 +15,6 @@ issue)
 - App will remove local logs read in and processed
 - App will read whats its told in config file and forward that to where its configured
 - If app is not configured to send log data and no IP given app default is 127.0.0.1  
+
+## Current Testing
+[Currently What Dev is testing with](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Testing)
