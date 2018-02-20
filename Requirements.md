@@ -1,8 +1,8 @@
 # Requirements
-Software:
+## Software:
 1. .Net 4.5.2 or newer
 
-# Execution Requirements:
+## Execution Requirements:
 - Require rights for proper function (local admin is recommended and needed to read eventlog since the patch the UAC bypass       
 issue)
 - Execution. 
