@@ -5,7 +5,7 @@
 
 ## Requirements:
 
-[What does SWELF need from you](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Requirements)
+[What does SWELF needs from you](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Requirements)
 
 ## Installation:
 
