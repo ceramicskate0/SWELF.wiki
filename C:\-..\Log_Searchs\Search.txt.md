@@ -3,18 +3,39 @@
 ### Command Summary:
 Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. 
 
+## Notes:
+~ is "Tilde Char".
+App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search.
+
+## General Searching:
+Any combination of the following as long as they are in order.
+
+ {Term or statement to search for}{Search Commands in v 0.1.1.0} '~' {EventLogName} '~' {EventID}
+
+** example:** powershell.exe,microsoft-windows-sysmon/operational,1 
+(This will be used to search microsoft-windows-sysmon/operational logs for cmd.exe with event id 1)
+
+**example:** ~microsoft-windows-sysmon/operational~1
+(Return all event id 1 in sysmon log)
+ 
+** example:** cmd.exe~microsoft-windows-sysmon/operational 
+ (This will be used to search microsoft-windows-sysmon/operational logs for cmd.exe)
+ 
+** example:** cmd.exe~microsoft-windows-powershell/operational 
+ (This will be used to search microsoft-windows-sysmon/operational logs)
+ 
+** example:** has been restricted by your Administrator by location with policy rule 
+ (This will be used to search ALL logs)
+ 
+** example:** csc.exe 
+ (This will be used to search ALL logs)
+ 
+** example:** log file was cleared 
+ (This will be used to search ALL logs)
+
 ### Search Config Syntax:
 {Search Commands in v 0.1.0.9}/{Search Term} "Tilde char" {EventLogName}  "Tilde char" {EventID}
 
-### General Searching:
-Any combination of the following as long as they are in order.
-
- {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde char" {EventLogName} "Tilde char" {EventID}
-
-### Notes:
-~ is "Tilde Char".
-
-App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search.
 
 ## Search Commands Syntax:
  eventdata_length':'{Minimum chars in eventlog event data section (does this by counting chars in the entire EventData Part of any eventlog)}
@@ -28,14 +49,14 @@ App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more
  regex':'{Regex string} (Available in Version 0.1.0.9 and later)
 
 ## [Examples:](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
- example: eventdata_length:200  
+** example:** eventdata_length:200  
  
- example: regex:\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b
+** example:** regex:\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b
       
- example: count:;:8
+** example: **count:;:8
  
- example: eventdata_length:9000
+** example:** eventdata_length:9000
  
- example(Only works for Sysmon and Windows Powershell Logs): commandline_length:500
+** example**(Only works for Sysmon and Windows Powershell Logs): commandline_length:500
  
- example(Only works for Sysmon and Windows Powershell Logs):commandline_contains:<script>
+** example**(Only works for Sysmon and Windows Powershell Logs):commandline_contains:<script>
