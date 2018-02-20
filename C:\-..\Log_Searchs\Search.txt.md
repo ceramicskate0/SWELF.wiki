@@ -1,8 +1,15 @@
 ## Search Commands:
-### Command Summary:
-Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. {Search Commands in v 0.1.0.9} '' {EventLogName} '' {EventID}
 
-## Syntax:
+### Command Summary:
+Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. 
+
+### Search Config Syntax:
+{Search Commands in v 0.1.0.9}/{Search Term} '' {EventLogName} '' {EventID}
+
+### Notes:
+App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search.
+
+## Search Commands Syntax:
  eventdata_length':'{Minimum chars in eventlog event data section (does this by counting chars in the entire EventData Part of any eventlog)}
  
  count':'{Term or statement to count}':'{Number of times in log before its a counted event}   
