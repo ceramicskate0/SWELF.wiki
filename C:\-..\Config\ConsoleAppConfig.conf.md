@@ -3,6 +3,7 @@
 ### Summary:
 
 Provides configuration information to the application on,
+All commands Below:
 
   Log_Collector={IPv4 of place to send some form of eventlog over port 514}
   
