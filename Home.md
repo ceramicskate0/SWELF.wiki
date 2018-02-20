@@ -1,12 +1,10 @@
-# Welcome to the SWELF wiki!
-
-# Simple-Windows-Event-Log-Forwarder (SWELF)
+# Welcome to the Simple-Windows-Event-Log-Forwarder (SWELF) wiki!
 
 ## Summary:
 
 Having to many log issues?!! This might help you, you tell it the log source and/or the event ID and/or the key words and/or the number of chars in log and/or the length of the commandline, and/or the length of the log itself and the SWELF app with send just that log to your SIEM, from a windows machine and in syslog format. RAW eventlog XML format, and a mixture or eventdata in xml as a syslog message.
 
-## The details:
+## [The Details:](https://github.com/ceramicskate0/SWELF/wiki/Knowledge-Base-Stuff:):
 
 Now in early release. 
 
