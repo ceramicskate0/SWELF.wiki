@@ -4,7 +4,7 @@
 Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. 
 
 ### Search Config Syntax:
-{Search Commands in v 0.1.0.9}/{Search Term} '' {EventLogName} '' {EventID}
+{Search Commands in v 0.1.0.9}/{Search Term} '~' {EventLogName} '~' {EventID}
 
 ### Notes:
 App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search.
