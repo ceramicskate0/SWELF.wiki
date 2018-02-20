@@ -6,6 +6,11 @@ Search commands can be combined in v. 0.1.1.0 to apply to a single log source an
 ### Search Config Syntax:
 {Search Commands in v 0.1.0.9}/{Search Term} "Tilde char" {EventLogName}  "Tilde char" {EventID}
 
+### General Searching:
+Any combination of the following as long as they are in order.
+
+ {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde char" {EventLogName} "Tilde char" {EventID}
+
 ### Notes:
 ~ is "Tilde Char".
 
