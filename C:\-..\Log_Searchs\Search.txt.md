@@ -1,5 +1,6 @@
 ## Search Commands:
-~ = Tilde Char
+~ is "Tilde Char"
+
 ### Command Summary:
 Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. 
 
