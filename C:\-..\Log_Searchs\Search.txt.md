@@ -1,4 +1,5 @@
 ## Searching:
+[Example Config](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
 
 ### Command Change Summary:
 Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. 
