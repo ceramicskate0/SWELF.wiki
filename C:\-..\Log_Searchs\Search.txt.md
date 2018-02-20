@@ -30,6 +30,6 @@ App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more
  
  example: eventdata_length:9000
  
- example(Only works for Sysmon Logs): commandline_length:500
+ example(Only works for Sysmon and Windows Powershell Logs): commandline_length:500
  
- example(Only works for Sysmon Logs):commandline_contains:<script>
+ example(Only works for Sysmon and Windows Powershell Logs):commandline_contains:<script>
