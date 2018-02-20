@@ -1,4 +1,4 @@
-## [Contribution](https://github.com/ceramicskate0/SWELF/pulls) or Recommendations:
+## [Contribution](https://github.com/ceramicskate0/SWELF/pulls) or [Recommendations](https://github.com/ceramicskate0/SWELF/issues):
 Open an issue and TAG it, more detail the better. Shy? Hit me up on twitter. If you can code it open a pull request.
 
 ## [ISSUES:](https://github.com/ceramicskate0/SWELF/issues)
