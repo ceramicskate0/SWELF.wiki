@@ -13,8 +13,8 @@ Now in early release. SWELF is designed to be a simple enough for almost anyone 
 ## The Apps Goal
 The goal here is ideally between this app, Sysmon (or another way to monitor commandline, network connections on the endpoint, and generate hashs (sha256) for running stuff), properly configured Powershell Logging (script block logging), configured your other favorite log sources to get everything you want/need, a SIEM or Log collector (SIEM recommended)(To sort through what your do want to forward), and a little review of your log data you could in theory make a leap forward in finding the footprints that alot of security solutions just cant seem to find (fileless).
 
-## Issues:
+## [ISSUES:](https://github.com/ceramicskate0/SWELF/issues)
 Open and issue we will chat it out. (BE A NICE HUMAN) Also please copy and paste the agents error log into issue. Shy? Hit me up on twitter.
 
-## Contribution or Recommendations:
+## [Contribution](https://github.com/ceramicskate0/SWELF/pulls) or Recommendations:
 Open an issue and TAG it, more detail the better. Shy? Hit me up on twitter. If you can code it open a pull request.
