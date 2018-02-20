@@ -39,7 +39,8 @@ Any combination of the following as long as they are in order.
 
 ## Search Commands Syntax:
 eventdata_length':'{Minimum chars in eventlog event data section (does this by counting chars in the entire EventData Part of any eventlog)}
- 
+
+## List Of Search Commands:
  count':'{Term or statement to count}':'{Number of times in log before its a counted event}   
  
  commandline_length':'{Number of chars in either target or parent commandline argument (it will evaluate the largest one)(Only works for Sysmon Logs)} (Available in Version 0.1.0.6 and later)
