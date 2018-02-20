@@ -5,7 +5,7 @@
 ## Execution Requirements:
 - Require rights for proper function (local admin is recommended and needed to read eventlog since the patch the UAC bypass       
 issue)
-- Execution. 
+- Execution of application by trigger in OS
 - Send Log data over 514/UDP to IP in config file you specify.
 - Read from disk and any location on local machine you want it to.
 - App will read and write eventlogs  
