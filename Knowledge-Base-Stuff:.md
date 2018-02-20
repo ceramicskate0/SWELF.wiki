@@ -15,3 +15,6 @@
 
 [SWELF Configuration](https://github.com/ceramicskate0/SWELF/wiki/C:%5C-..%5CConfig%5C)
 
+## How to use SWELF
+
+[SWELF Usage](https://github.com/ceramicskate0/SWELF/wiki/How-to-use-SWELF)
