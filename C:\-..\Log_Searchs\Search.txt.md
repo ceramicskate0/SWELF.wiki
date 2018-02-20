@@ -21,7 +21,7 @@ App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more
  
  regex':'{Regex string} (Available in Version 0.1.0.9 and later)
 
-## Examples:
+## [Examples:](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
  example: eventdata_length:200  
  
  example: regex:\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b
