@@ -8,6 +8,7 @@ Search commands can be combined in v. 0.1.1.0 to apply to a single log source an
 
 ### Notes:
 ~ is "Tilde Char".
+
 App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search.
 
 ## Search Commands Syntax:
