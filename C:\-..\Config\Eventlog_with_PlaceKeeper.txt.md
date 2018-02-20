@@ -1,0 +1,9 @@
+# Eventlog_with_PlaceKeeper.txt
+
+(DONT EVER DO ANYTHING HERE BUT RESET COUNTER TO TELL APP TO RESEARCH LOG)
+
+### Summary:
+
+Logname'=' EventID Number (if 1st run '1' can be used) WARNING: Only change to number if you wish to have app rescan logs from beginning.
+
+NOTE: If you forget to add the log here and you want to search it never fear app will handle it for you :)
