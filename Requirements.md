@@ -1,0 +1,17 @@
+# Requirements
+Software:
+1. .Net 4.5.2 or newer
+
+# Execution Requirements:
+- Require rights for proper function (local admin is recommended and needed to read eventlog since the patch the UAC bypass       
+issue)
+- Execution. 
+- Send Log data over 514/UDP to IP in config file you specify.
+- Read from disk and any location on local machine you want it to.
+- App will read and write eventlogs  
+- Launch processes (itself)
+- App will run in its execution account
+- App will write and function in its current folder
+- App will remove local logs read in and processed
+- App will read whats its told in config file and forward that to where its configured
+- If app is not configured to send log data and no IP given app default is 127.0.0.1  
