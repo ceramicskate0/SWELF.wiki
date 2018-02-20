@@ -12,25 +12,25 @@ Any combination of the following as long as they are in order.
 
  {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde Char" {EventLogName} "Tilde Char" {EventID}
 
-** example:** powershell.exe,microsoft-windows-sysmon/operational,1 
+**example:** powershell.exe,microsoft-windows-sysmon/operational,1 
 (This will be used to search microsoft-windows-sysmon/operational logs for cmd.exe with event id 1)
 
-** example:** "Tilde Char" microsoft-windows-sysmon/operational~1
+**example:** "Tilde Char" microsoft-windows-sysmon/operational~1
 (Return all event id 1 in sysmon log)
  
-** example:** cmd.exe"Tilde Char"microsoft-windows-sysmon/operational 
+**example:** cmd.exe"Tilde Char"microsoft-windows-sysmon/operational 
  (This will be used to search microsoft-windows-sysmon/operational logs for cmd.exe)
  
-** example:** cmd.exe"Tilde Char"microsoft-windows-powershell/operational 
+**example:** cmd.exe"Tilde Char"microsoft-windows-powershell/operational 
  (This will be used to search microsoft-windows-sysmon/operational logs)
  
-** example:** has been restricted by your Administrator by location with policy rule 
+**example:** has been restricted by your Administrator by location with policy rule 
  (This will be used to search ALL logs)
  
-** example:** csc.exe 
+**example:** csc.exe 
  (This will be used to search ALL logs)
  
-** example:** log file was cleared 
+**example:** log file was cleared 
  (This will be used to search ALL logs)
 
 ### Search Config Syntax:
@@ -38,7 +38,7 @@ Any combination of the following as long as they are in order.
 
 
 ## Search Commands Syntax:
- eventdata_length':'{Minimum chars in eventlog event data section (does this by counting chars in the entire EventData Part of any eventlog)}
+eventdata_length':'{Minimum chars in eventlog event data section (does this by counting chars in the entire EventData Part of any eventlog)}
  
  count':'{Term or statement to count}':'{Number of times in log before its a counted event}   
  
@@ -49,14 +49,14 @@ Any combination of the following as long as they are in order.
  regex':'{Regex string} (Available in Version 0.1.0.9 and later)
 
 ## [Examples:](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
-** example:** eventdata_length:200  
+**example:** eventdata_length:200  
  
-** example:** regex:\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b
+**example:** regex:\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b
       
-** example: **count:;:8
+**example: **count:;:8
  
-** example:** eventdata_length:9000
+**example:** eventdata_length:9000
  
-** example**(Only works for Sysmon and Windows Powershell Logs): commandline_length:500
+**example**(Only works for Sysmon and Windows Powershell Logs): commandline_length:500
  
-** example**(Only works for Sysmon and Windows Powershell Logs):commandline_contains:<script>
+**example**(Only works for Sysmon and Windows Powershell Logs):commandline_contains:<script>
