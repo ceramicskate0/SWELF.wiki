@@ -1,13 +1,13 @@
 ## Helpful External Stuff to check out before SWELF:
 [Sysmon Configuration](https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Information)
 
-## Installation:
-
-[How to Install](https://github.com/ceramicskate0/SWELF/wiki/How-to-install)
-
 ## Requirements:
 
 [What does SWELF need from you](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Requirements)
+
+## Installation:
+
+[How to Install](https://github.com/ceramicskate0/SWELF/wiki/How-to-install)
 
 ## Index of Config Files:
 
