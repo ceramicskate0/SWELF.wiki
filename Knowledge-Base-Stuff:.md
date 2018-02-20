@@ -1,5 +1,6 @@
 ## Helpful External Stuff to check out before SWELF:
 [Sysmon Configuration](https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Information)
+
 [Powershell Logging](https://www.fireeye.com/blog/threat-research/2016/02/greater_visibilityt.html)
 
 ## Requirements:
