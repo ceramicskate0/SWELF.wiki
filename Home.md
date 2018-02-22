@@ -22,3 +22,6 @@ Open an issue and TAG it, more detail the better. Shy? Hit me up on twitter. If 
 
 ## KnowledgeBase:
 [KnowledgeBase](https://github.com/ceramicskate0/SWELF/wiki/Knowledge-Base-Stuff:)
+
+## SWELF Design
+![swelf design](https://user-images.githubusercontent.com/6934294/36569090-30ac4258-17e1-11e8-9263-a81cee3ef7a8.PNG)
