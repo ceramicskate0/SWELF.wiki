@@ -11,6 +11,12 @@
 
 [How to Install](https://github.com/ceramicskate0/SWELF/wiki/How-to-install)
 
+## Configuration:
+- App will make files it needs, but you can do this aswell.
+- Once the app has the files it needs the user (you) modifies the config files ConsoleAppConfig.conf and Search.txt.
+- Search.txt is what the app will use to search log files to find what you want.
+- ConsoleAppConfig.conf will tell SWLF what to do with the logs it finds.
+
 ## Index of Config Files:
 
 [Searching](https://github.com/ceramicskate0/SWELF/wiki/C:%5C-..%5CLog_Searchs%5CSearch.txt)
