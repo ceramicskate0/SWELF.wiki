@@ -16,5 +16,11 @@ issue)
 - App will read whats its told in config file and forward that to where its configured
 - If app is not configured to send log data and no IP given app default is 127.0.0.1  
 
+## Configuration:
+- App will make files it needs, but you can do this aswell.
+- Once the app has the files it needs the user (you) modifies the config files [ConsoleAppConfig.conf](https://github.com/ceramicskate0/SWELF/wiki/C:%5C-..%5CConfig%5CConsoleAppConfig.conf) and [Search.txt](https://github.com/ceramicskate0/SWELF/wiki/C:%5C-..%5CLog_Searchs%5CSearch.txt).
+- Search.txt is what the app will use to search log files to find what you want.
+- ConsoleAppConfig.conf will tell SWLF what to do with the logs it finds.
+
 ## Current Testing
 [Currently What Dev is testing with](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Testing)
