@@ -14,7 +14,7 @@ All commands in format required Below:
 
  {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde Char" {EventLogName} "Tilde Char" {EventID}
 
-**example:** powershell.exe,microsoft-windows-sysmon/operational,1 
+**example:** powershell.exe "Tilde Char" microsoft-windows-sysmon/operational "Tilde Char" 1 
 (This will be used to search microsoft-windows-sysmon/operational logs for cmd.exe with event id 1)
 
 **example:** "Tilde Char" microsoft-windows-sysmon/operational~1
@@ -23,7 +23,7 @@ All commands in format required Below:
 **example:** cmd.exe"Tilde Char"microsoft-windows-sysmon/operational 
  (This will be used to search microsoft-windows-sysmon/operational logs for cmd.exe)
  
-**example:** cmd.exe"Tilde Char"microsoft-windows-powershell/operational 
+**example:** cmd.exe "Tilde Char" microsoft-windows-powershell/operational 
  (This will be used to search microsoft-windows-sysmon/operational logs)
  
 **example:** has been restricted by your Administrator by location with policy rule 
