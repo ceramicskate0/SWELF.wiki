@@ -3,9 +3,10 @@
 
 2. Place the exe in a directory you want it to run from. (Program files (recommended), appdata, your desktop) (it should stay in that location for its lifetime)
 
-3. Now you have options. Double click the app and run it one time to have it build out its default config (default depends on version) **OR ** place the directories and files located in repo's [Example](https://github.com/ceramicskate0/SWELF/tree/master/examples) folder in the same dir as the app.
+3. See How to Execute SWELF [HERE](https://github.com/ceramicskate0/SWELF/wiki/How-to-Execute-SWELF)
 
-4. See How to Execute SWELF [HERE](https://github.com/ceramicskate0/SWELF/wiki/How-to-Execute-SWELF)
+4. Now you have options. Double click the app and run it one time to have it build out its default config (default depends on version) **OR ** place the directories and files located in repo's [Example](https://github.com/ceramicskate0/SWELF/tree/master/examples) folder in the same dir as the app.
+
 
 Configuration:
 - App will make files it needs, but you can do this aswell.
