@@ -1,0 +1,1 @@
+In the Windows Word logging is some what complicated.
