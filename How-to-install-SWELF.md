@@ -5,6 +5,8 @@
 
 3. Now you have options. Double click the app and run it one time to have it build out its default config (default depends on version) **OR ** place the directories and files located in repo's [Example](https://github.com/ceramicskate0/SWELF/tree/master/examples) folder in the same dir as the app.
 
+4. See How to Execute SWELF [HERE](https://github.com/ceramicskate0/SWELF/wiki/How-to-Execute-SWELF)
+
 Configuration:
 - App will make files it needs, but you can do this aswell.
 - Once the app has the files it needs the user (you) modifies the config files ConsoleAppConfig.conf and Search.txt.
