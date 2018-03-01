@@ -1,1 +1,0 @@
-![swelf design](https://user-images.githubusercontent.com/6934294/36569090-30ac4258-17e1-11e8-9263-a81cee3ef7a8.PNG)
