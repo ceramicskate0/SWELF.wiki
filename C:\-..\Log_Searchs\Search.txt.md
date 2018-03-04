@@ -6,10 +6,15 @@ Search commands can be combined in v. 0.1.1.0 to apply to a single log source an
 
 ### Commdands:
 **count**:{string to find}:{Min num of occurances}
+
 **eventdata_length**:{Min num of occurances}
+
 **commandline_length**:{Min num of occurances}
+
 **commandline_contains**:{string to find}:{Min num of occurances}
+
 **commandline_count**:{Min num of occurances}
+
 **regex**:{Regex}
 
 ## Notes:
