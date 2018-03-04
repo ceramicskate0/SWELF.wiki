@@ -45,17 +45,17 @@ All commands in format required Below:
 eventdata_length':'{Minimum chars in eventlog event data section (does this by counting chars in the entire EventData Part of any eventlog)}
 
 ### List Of Search Commands:
-**count**:{string to find}:{Min num of occurances}
+1. **count**:{string to find}:{Min num of occurances}
 
-**eventdata_length**:{Min num of occurances}
+2. **eventdata_length**:{Min num of occurances}
 
-**commandline_length**:{Min num of occurances}
+3. **commandline_length**:{Min num of occurances}
 
-**commandline_contains**:{string to find}:{Min num of occurances}
+4. **commandline_contains**:{string to find}:{Min num of occurances}
 
-**commandline_count**:{Min num of occurances}
+5. **commandline_count**:{Min num of occurances}
 
-**regex**:{Regex}
+6. **regex**:{Regex}
 
 ## Commands Info:
  count':'{Term or statement to count}':'{Number of times in log before its a counted event}   
