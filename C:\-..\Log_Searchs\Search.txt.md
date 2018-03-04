@@ -75,6 +75,7 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
  
 **example:** eventdata_length:9000
  
-**example** (Only works for Sysmon and Windows Powershell Logs): commandline_length:500
- 
-**example** (Only works for Sysmon and Windows Powershell Logs):commandline_contains:<script>
+**example** commandline_length:500
+(Only works for Sysmon and Windows Powershell Logs)
+**example** commandline_contains:<script>
+(Only works for Sysmon and Windows Powershell Logs)
