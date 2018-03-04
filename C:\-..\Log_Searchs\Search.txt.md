@@ -44,7 +44,7 @@ All commands in format required Below:
 
 eventdata_length':'{Minimum chars in eventlog event data section (does this by counting chars in the entire EventData Part of any eventlog)}
 
-### Commdands:
+### List Of Search Commands:
 **count**:{string to find}:{Min num of occurances}
 
 **eventdata_length**:{Min num of occurances}
@@ -57,7 +57,7 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 
 **regex**:{Regex}
 
-## List Of Search Commands:
+## Commands Info:
  count':'{Term or statement to count}':'{Number of times in log before its a counted event}   
  
  commandline_length':'{Number of chars in either target or parent commandline argument (it will evaluate the largest one)(Only works for Sysmon Logs)} (Available in Version 0.1.0.6 and later)
