@@ -24,4 +24,4 @@ Open an issue and TAG it, more detail the better. Shy? Hit me up on twitter. If 
 [KnowledgeBase](https://github.com/ceramicskate0/SWELF/wiki/Knowledge-Base-Stuff:)
 
 ## SWELF Design
-![swelf design](https://user-images.githubusercontent.com/6934294/36569090-30ac4258-17e1-11e8-9263-a81cee3ef7a8.PNG)
+![swelf design](https://user-images.githubusercontent.com/6934294/36953050-de3a92e6-1fdc-11e8-9d8f-44a3660249b1.PNG)
