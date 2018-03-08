@@ -7,9 +7,9 @@ SWELF will only accept command line inputs for certain reasons.
 3. Its passed Help command
 4. App is run and told to output findings to CSV instead of send to event log forwarder
 
-## -----------
-## |Commands:|
-## -----------
+
+## Commands:
+
 
 **-EVTX_File** C:\..\..\evtx.evtx
      Filepath to EVTX file
