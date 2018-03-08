@@ -2,14 +2,21 @@
 
 ### Summary:
 
-Provides configuration information to the application on,
-All commands Below:
+This file provides configuration information to the application on.
 
-  Log_Collector={IPv4 of place to send some form of eventlog over port 514}
+
+Commands:
+
+  **Log_Collector**={IPv4 of place to send some form of eventlog over port 514}
   
-  Log_Collector1-5={IPv4 of place to send some form of eventlog over port 514}
+  **Log_Collector1-5**={IPv4 of place to send some form of eventlog over port 514}
   
-  output_format={"xml" or "data" or "syslog" or "syslogxml"}
+  **output_format**={"xml" or "data" or "syslog" or "syslogxml"}
+
+  **central_app_config** ={http://{IP or URL with or without uncommonport socket}/DirPath to dir containing config files}
+
+  **central_search_config**={http://{IP or URL with or without uncommonport socket}/DirPath to dir containing search files}
+
 
 ### EXAMPLE:
 
@@ -24,3 +31,5 @@ All commands Below:
  **example**(Dont Send Data): 
  
  **example**: outputformat=syslog
+
+ **example**: central_app_config=http://127.0.0.1:8080/SWELF/examples/Config/
