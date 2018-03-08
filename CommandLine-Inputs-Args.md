@@ -22,6 +22,7 @@ SWELF will only accept command line inputs for certain reasons.
      If no file path provided it will output in CWD
 
 **-Dissolve**
+
      Try to Disolve app when its complete
 
 **-Search_Terms** C:\..\..\Search.txt
