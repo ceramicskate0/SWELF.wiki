@@ -6,3 +6,6 @@ SWELF will need the files in the knowledgebase in order to run. The files must b
 
 For local SWELF usage without using it as a eventlog forwarder See 
 [HERE](https://github.com/ceramicskate0/SWELF/wiki/CommandLine-Inputs-Args-for-local-usage)
+
+References on where to start finding what to hunt for:
+[Help/starting place for Log Hunting](https://github.com/api0cradle/LOLBAS)
