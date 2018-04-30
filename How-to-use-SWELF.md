@@ -11,6 +11,6 @@ References on where to start finding what to hunt for:
 
      Help/starting place for Log Hunting
 
-        * [Living of the Land](https://github.com/api0cradle/LOLBAS)
+        *[Living of the Land](https://github.com/api0cradle/LOLBAS)
 
-        * [Testing and Reference](https://github.com/redcanaryco/atomic-red-team)
+        *[Testing and Reference](https://github.com/redcanaryco/atomic-red-team)
