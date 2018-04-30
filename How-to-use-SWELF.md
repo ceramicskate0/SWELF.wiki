@@ -8,4 +8,9 @@ For local SWELF usage without using it as a eventlog forwarder See
 [HERE](https://github.com/ceramicskate0/SWELF/wiki/CommandLine-Inputs-Args-for-local-usage)
 
 References on where to start finding what to hunt for:
-[Help/starting place for Log Hunting](https://github.com/api0cradle/LOLBAS)
+
+     Help/starting place for Log Hunting
+
+        * [Living of the Land](https://github.com/api0cradle/LOLBAS)
+
+        * [Testing and Reference](https://github.com/redcanaryco/atomic-red-team)
