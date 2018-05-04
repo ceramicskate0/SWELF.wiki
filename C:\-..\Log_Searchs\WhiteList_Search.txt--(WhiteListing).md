@@ -1,5 +1,6 @@
 Searching:
 Example Config
+
 [WhiteListing_Search.txt](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Whitelist_Searchs.txt)
 
 Command Change Summary:
