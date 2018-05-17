@@ -2,15 +2,15 @@
 [Example Config](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
 
 ### Command Change Summary:
-Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. 
+> Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. 
 
 ## Notes:
 ~ is "Tilde Char".
 App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search.
 
 # General Searching:
-Any combination of the following as long as they are in order. 
-All commands in format required Below:
+> Any combination of the following as long as they are in order. 
+> All commands in format required Below:
 
  {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde Char" {EventLogName} "Tilde Char" {EventID}
 
