@@ -4,4 +4,4 @@
 **POWERSHELL SCRIPT BLOCK LOGS:**
 * Enabling this is required for full SWELF operation and for you the end user to get full visibility into what is going on with Powershell on your endpoint.
 
-REF:https://docs.microsoft.com/en-us/powershell/wmf/5.0/audit_script
+REF: https://docs.microsoft.com/en-us/powershell/wmf/5.0/audit_script
