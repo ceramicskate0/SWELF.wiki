@@ -36,11 +36,11 @@ App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more
  (This will be used to search ALL logs)
 
 ### Search Config Syntax:
-{Search Commands in v 0.1.0.9}/{Search Term} "Tilde char" {EventLogName}  "Tilde char" {EventID}
+> {Search Commands in v 0.1.0.9}/{Search Term} "Tilde char" {EventLogName}  "Tilde char" {EventID}
 
 
 # Search Commands:
-All commands in format required Below:
+> All commands in format required Below:
 
 eventdata_length':'{Minimum chars in eventlog event data section (does this by counting chars in the entire EventData Part of any eventlog)}
 
