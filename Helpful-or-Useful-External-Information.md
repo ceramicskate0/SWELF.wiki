@@ -7,7 +7,7 @@
 REF: https://docs.microsoft.com/en-us/powershell/wmf/5.0/audit_script
 
 **Detect Injected Thread:**
-Author - Jared Atkinson (@jaredcatkinson).
-Used for Memory resident malware (fileless malware) often uses a form of memory injection to get code execution. Get-InjectedThread looks at each running thread to determine if it is the result of memory injection.
+* Author - Jared Atkinson (@jaredcatkinson).
+* Used for Memory resident malware (fileless malware) often uses a form of memory injection to get code execution. Get-InjectedThread looks at each running thread to determine if it is the result of memory injection.
 
 REF: https://gist.github.com/jaredcatkinson/23905d34537ce4b5b1818c3e6405c1d2
