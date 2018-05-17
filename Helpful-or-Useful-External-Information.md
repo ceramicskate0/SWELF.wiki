@@ -1,3 +1,5 @@
+None of the projects below have i created or maintain.
+
 ## **SYSMON:**
 * If your using [SYSMON](https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon) (Highly recommended) and want a starting point for a config file there is a 1 size fits all config file at https://github.com/SwiftOnSecurity/sysmon-config. This will further reduce logs created and sent to SIEM. There is also a good one here https://github.com/ion-storm/sysmon-config. Need a SIEM? AlienVault and Security Onion(with Elk stack) is a good free placed to start.
 
@@ -7,7 +9,11 @@
 REF: https://docs.microsoft.com/en-us/powershell/wmf/5.0/audit_script
 
 ## **Detect Injected Thread:**
-* Author - Jared Atkinson (@jaredcatkinson).
 * Used for Memory resident malware (fileless malware) often uses a form of memory injection to get code execution. Get-InjectedThread looks at each running thread to determine if it is the result of memory injection.
 
 REF: https://gist.github.com/jaredcatkinson/23905d34537ce4b5b1818c3e6405c1d2
+
+## **PowerForensics:**
+PowerForensics provides an all in one platform for live disk forensic analysis
+
+REF: https://github.com/Invoke-IR/PowerForensics
