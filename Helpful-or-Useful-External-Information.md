@@ -17,3 +17,13 @@ REF: https://gist.github.com/jaredcatkinson/23905d34537ce4b5b1818c3e6405c1d2
 PowerForensics provides an all in one platform for live disk forensic analysis
 
 REF: https://github.com/Invoke-IR/PowerForensics
+
+## **DeepBlueCLI:**
+DeepBlueCLI 2.0. Eric Conrad, Backshore Communications, LLC. deepblue at backshore dot net.
+
+REF: https://github.com/sans-blue-team/DeepBlueCLI
+
+## **Revoke Obfuscation:**
+Revoke-Obfuscation is a PowerShell v3.0+ compatible PowerShell obfuscation detection framework.
+
+REF: https://github.com/danielbohannon/Revoke-Obfuscation
