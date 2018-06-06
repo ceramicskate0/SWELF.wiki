@@ -25,7 +25,7 @@ SWELF will only accept command line inputs for certain reasons.
 
      Try to Disolve app when its complete
 
-**-Search_Terms** C:\..\..\[Search.txt](https://github.com/ceramicskate0/SWELF/wiki/%5CLog_Searchs%5CSearch.txt-(SWELF-SEARCH-FILE))
+**-Search_Terms** C:\..\..\ [Search.txt](https://github.com/ceramicskate0/SWELF/wiki/%5CLog_Searchs%5CSearch.txt-(SWELF-SEARCH-FILE))
 
      FileMust be the same as Search.txt when app is installed
 
