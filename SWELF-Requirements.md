@@ -19,7 +19,7 @@ issue)
 ## Configuration:
 - See setup [HERE](https://github.com/ceramicskate0/SWELF/wiki/How-to-install-SWELF)
 - App will make files it needs, but you can do this as well.
-- Once the app has the files it needs the user (you) modifies the config files [ConsoleAppConfig.conf](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5CConsoleAppConfig.conf-(SWELF-APP-CONFIG)) and [Search.txt](https://github.com/ceramicskate0/SWELF/wiki/C:%5C-..%5CLog_Searchs%5CSearch.txt).
+- Once the app has the files it needs the user (you) modifies the config files [ConsoleAppConfig.conf](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5CConsoleAppConfig.conf-(SWELF-APP-CONFIG)) and [Search.txt](https://github.com/ceramicskate0/SWELF/wiki/%5CLog_Searchs%5CSearch.txt-(SWELF-SEARCH-FILE)).
 - Search.txt is what the app will use to search log files to find what you want.
 - ConsoleAppConfig.conf will tell SWLF what to do with the logs it finds.
 
