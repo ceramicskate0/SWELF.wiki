@@ -22,7 +22,10 @@ issue)
 - Once the app has the files it needs the user (you) modifies the config files [ConsoleAppConfig.conf](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5CConsoleAppConfig.conf-(SWELF-APP-CONFIG)) and [Search.txt](https://github.com/ceramicskate0/SWELF/wiki/%5CLog_Searchs%5CSearch.txt-(SWELF-SEARCH-FILE)).
 - Search.txt is what the app will use to search log files to find what you want.
 - ConsoleAppConfig.conf will tell SWLF what to do with the logs it finds.
+
+## Security related Configuration:
 - SWELF's running directory should be under Folder access control or Ransomware Protection (Windows 10) and the exception should then be made for SWELF.exe. This can be done through Windows Defender.
+- Do not exempt fro AV. But its not signed yet so keep that in mind.
 
 ## Current Testing
 [Currently What Dev is testing with](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Testing)
