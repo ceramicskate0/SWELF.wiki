@@ -24,7 +24,7 @@
 
 [Searching](https://github.com/ceramicskate0/SWELF/wiki/C:%5C-..%5CLog_Searchs%5CSearch.txt)
 
-[SWELF Configuration](https://github.com/ceramicskate0/SWELF/wiki/C:%5C-..%5CConfig%5C)
+[SWELF Configuration](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5C)
 
 ## How to use SWELF
 
