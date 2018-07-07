@@ -12,4 +12,6 @@ Log Collection Platforms or SIEMs being used in testing SWELF:
 
     - Splunk 
     
+    - Graylog
+
     - Kiwi Syslog
