@@ -12,7 +12,7 @@
 
 ## Installation:
 
-[How to Install](https://github.com/ceramicskate0/SWELF/wiki/How-to-install)
+[How to Install](https://github.com/ceramicskate0/SWELF/wiki/How-to-'install'-SWELF)
 
 ## Configuration:
 - App will make files it needs, but you can do this aswell.
