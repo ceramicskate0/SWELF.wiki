@@ -2,7 +2,7 @@
 
 ## Summary:
 
-> Having the to many logs issue?!! This might help you, you tell it the log source and/or the event ID and/or the key words and/or the number of chars in log and/or the length of the commandline, and/or the length of the log itself and the SWELF app with send just that log to your SIEM, from a windows machine and in syslog format. RAW eventlog XML format, and a mixture or eventdata in xml as a syslog message. To get started learning about SWELF click [HERE](https://github.com/ceramicskate0/SWELF/wiki/Knowledge-Base-Stuff)
+>" Having the to many logs issue?!!" This might help you. You tell it the log source and/or the event ID and/or the key words and/or the number of chars in log and/or the length of the commandline, and/or the length of the log itself and the SWELF app with send just that log to your SIEM, from a windows machine and in syslog format. RAW eventlog XML format, and a mixture or eventdata in xml as a syslog message. To get started learning about SWELF click [HERE](https://github.com/ceramicskate0/SWELF/wiki/Knowledge-Base-Stuff)
 
 
 ## [The Details:](https://github.com/ceramicskate0/SWELF/wiki/Knowledge-Base-Stuff:)
