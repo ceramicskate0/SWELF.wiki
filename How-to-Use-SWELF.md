@@ -6,7 +6,7 @@
 
 > SWELF will need the files in the knowledgebase in order to run. The files must be in the correct spot. If they are not SWELF will make default configs for you to edit. This app has no output to the screen (makes it faster) everything it thinks the operator need to know will be logged in eventlog and/or local log file. On first run if nothing is setup right you will have to run the app 2 times so it can make its default config files. At this point since its early release id recommend following the examples as close as possible. No wonky "what if I.." stuff. but if you do please feel free to provide feedback
 
-> For use cases on [HERE](SWELF Clikc HEREhttps://github.com/ceramicskate0/SWELF/wiki/How-to-Execute-SWELF)
+> For use cases for SWELF Click [HERE]https://github.com/ceramicskate0/SWELF/wiki/How-to-Execute-SWELF)
 
 # **References on where to start finding what to hunt for (Searchs.txt):**
 
