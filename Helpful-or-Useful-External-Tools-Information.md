@@ -27,3 +27,11 @@ REF: https://github.com/sans-blue-team/DeepBlueCLI
 Revoke-Obfuscation is a PowerShell v3.0+ compatible PowerShell obfuscation detection framework.
 
 REF: https://github.com/danielbohannon/Revoke-Obfuscation
+
+# **References on where to start finding what to hunt for (Searchs.txt):**
+
+### Help/starting place for Log Hunting
+
+* [Living of the Land repo](https://github.com/api0cradle/LOLBAS)
+
+* [Testing and Reference repo](https://github.com/redcanaryco/atomic-red-team)
