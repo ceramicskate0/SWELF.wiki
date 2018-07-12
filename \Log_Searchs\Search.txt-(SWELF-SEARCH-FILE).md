@@ -83,6 +83,6 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 
 **example** commandline_contains:<script>
 
-**example** not_in_log:chrome.exe
+**example** not_in_log:chrome.exe~Microsoft-Windows-Sysmon/Operational~
 
 (Only works for Sysmon and Windows Powershell Logs)
