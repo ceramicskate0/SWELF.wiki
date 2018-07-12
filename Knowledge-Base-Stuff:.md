@@ -30,6 +30,8 @@
 
 [SWELF Usage](https://github.com/ceramicskate0/SWELF/wiki/How-to-use-SWELF)
 
+[Expanding SWELF through your own Plugins](https://github.com/ceramicskate0/SWELF/wiki/Plugins)
+
 ## Places to start for Plugins:
 
 https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Tools-Information
