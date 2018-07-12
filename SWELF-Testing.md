@@ -6,7 +6,7 @@ Currently testing on windows 10 with configured Device Guard/app whitelisting, U
 ### **New Features:**
 - Currently testing central config option in app to use ANY web server in HTTP as location to store app config and have app read it making Enterprise config easier than GPO of scheduled task.
 
-Log Collection Platforms or SIEMs being used in testing SWELF:
+### **Log Collection Platforms or SIEMs being used in testing SWELF:**
 
     - Kibana/ELK (on Security Onion)
 
