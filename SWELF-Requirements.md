@@ -5,11 +5,13 @@
 ## Execution Requirements:
 - Require rights for proper function (local admin is recommended and needed to read eventlog since the patch the UAC bypass       
 issue)
-- Execution of application by trigger in OS
+- SWELF will not require network rights
+- SWELF will require domain anything. 
+- Execution of application by trigger in OS (reg,scheduled task, anything in autoruns really)
 - Send Log data over 514/UDP to IP in config file you specify.
 - Read from disk and any location on local machine you want it to.
 - App will read and write eventlogs  
-- Launch processes (itself)
+- Launch child processes (Powershell if plugin options are used) (If you dont want that you can limit it in Windows 10 via exploit protection).
 - App will run in its execution account
 - App will write and function in its current folder
 - App will remove local logs read in and processed
@@ -25,8 +27,8 @@ issue)
 
 ## Security related Configuration:
 - SWELF's running directory should be under Folder access control or Ransomware Protection (Windows 10) and the exception should then be made for SWELF.exe. This can be done through Windows Defender.
-- While not required it is highly encourage to add SWELF to you exploit protection software.
-- Do not exempt fro AV. But its not signed yet so keep that in mind.
+- While not required it is highly encourage to add SWELF to you exploit protection software or EMET. Published guidance will be available soon when security testing takes place after 0.5.0.0 release is public.
+- Do not exempt from AV. But its not signed yet so keep that in mind when you see alerts for it from reputation engines (its not widely used). 
 
 ## Current Testing
 [Currently What Dev is testing with](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Testing)
