@@ -15,3 +15,6 @@ Log Collection Platforms or SIEMs being used in testing SWELF:
     - Graylog
 
     - Kiwi Syslog
+
+APP Security:
+Security Testing and Security Improvements being pushed in 0.5.0.0 release.
