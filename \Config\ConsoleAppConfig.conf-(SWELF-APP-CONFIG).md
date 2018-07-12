@@ -16,7 +16,7 @@ Commands:
   **central_app_config** ={http://{IP or URL with or without uncommonport socket}/DirPath to dir containing config files}
 
   **central_search_config**={http://{IP or URL with or without uncommonport socket}/DirPath to dir containing search files}
-- **log_level**  ={It will search windows event log for severity level of event log and return just those logs}{ "verbose","infomrtaion","warning","critical"}
+ **log_level**  ={It will search windows event log for severity level of event log and return just those logs}{ "verbose","infomrtaion","warning","critical"}
 
 
 ### EXAMPLE:
@@ -34,4 +34,5 @@ Commands:
  **example**: outputformat=syslog
 
  **example**: central_app_config=http://127.0.0.1:8080/SWELF/examples/Config/
-example: log_level=warning
+
+ **example**: log_level=infomrtaion
