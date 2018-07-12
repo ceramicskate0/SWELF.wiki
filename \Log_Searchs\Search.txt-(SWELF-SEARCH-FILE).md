@@ -55,7 +55,9 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 
 5. **commandline_count**:{Min num of occurances}
 
-6. **regex**:{Regex}
+6. **regex**:{Create your own Regular Expression}
+
+7. **not_in_log**: It will search the eventlog in search command (must have event log name). It will search to see if it does not contain information.
 
 ## Commands Info:
  count':'{Term or statement to count}':'{Number of times in log before its a counted event}   
@@ -80,5 +82,7 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 (Only works for Sysmon and Windows Powershell Logs)
 
 **example** commandline_contains:<script>
+
+**example** not_in_log:chrome.exe
 
 (Only works for Sysmon and Windows Powershell Logs)
