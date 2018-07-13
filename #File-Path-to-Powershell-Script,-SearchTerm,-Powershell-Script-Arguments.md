@@ -2,7 +2,7 @@
 
 ### Searchs.txt Format:
 
-**File Path to Powershell Script** ~ **SearchTerm/Command** ~ **Powershell Script Arguments**
+> **File Path to Powershell Script** ~ **SearchTerm/Command** ~ **Powershell Script Arguments**
 
 ### Summary:
 
