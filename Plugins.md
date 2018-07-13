@@ -18,5 +18,5 @@
 **C:\..\..\Plugins\Scripts**
 
 ### IMPORTANT NOTE:
-When central configuration is utilized for plugins I left it to you to get the scripts to the endpoint to execute.  
+> When central configuration is utilized for plugins I left it to you to get the scripts to the endpoint to execute.  
  
