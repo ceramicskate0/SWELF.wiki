@@ -7,7 +7,7 @@
 **Plugin Layout:**
 - The directory of what you want SWLF to find in the output (just like Event Log) **C:\..\..\Plugins\Plugin_Searchs\**
 - The file to tell SWELF what to find in the Powershell output is here **C:\..\..\Plugins\Plugin_Searchs\Searchs.txt** 
-- All the Scripts that SWELF is to run as Plugins must be in this directory **C:\..\..\Plugins\Scripts\ **
+- All the Scripts that SWELF is to run as Plugins must be in this directory **C:\..\..\Plugins\Scripts\**
 
 **IMPORTANT NOTE:**
 When central configuration is utilized for plugins I left it to you to get the scripts to the endpoint to execute.  
