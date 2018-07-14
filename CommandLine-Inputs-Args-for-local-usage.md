@@ -37,7 +37,7 @@ SWELF will only accept command line inputs for certain reasons.
 
      Display this menu
 
-**-Evtx_folder** C:\..\..\folername\
+**-Evtx_folder** C:\..\..\folername\ (Available in version 0.3.1.0 and later)
 
     Reads all .evtx files in the directory provided
 
