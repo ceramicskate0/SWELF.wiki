@@ -13,11 +13,6 @@ REF: https://docs.microsoft.com/en-us/powershell/wmf/5.0/audit_script
 
 REF: https://gist.github.com/jaredcatkinson/23905d34537ce4b5b1818c3e6405c1d2
 
-## **PowerForensics:**
-PowerForensics provides an all in one platform for live disk forensic analysis
-
-REF: https://github.com/Invoke-IR/PowerForensics
-
 ## **DeepBlueCLI:**
 DeepBlueCLI 2.0. Eric Conrad, Backshore Communications, LLC. deepblue at backshore dot net.
 
