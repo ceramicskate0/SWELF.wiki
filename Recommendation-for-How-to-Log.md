@@ -7,7 +7,7 @@ Want more follow this [Link](https://github.com/ceramicskate0/SWELF/wiki/Helpful
 
 Reference Sites/Good reads on what other think you should log:
 
-> - https://www.malwarearchaeology.com/cheat-sheets
-> - https://support.microsoft.com/en-us/help/318380/description-of-microsoft-internet-information-services-iis-5-0-and-6-0
-> - https://www.jpcert.or.jp/english/pub/sr/20170612ac-ir_research_en.pdf
+> - [Security minded Monitoring](https://www.malwarearchaeology.com/cheat-sheets)
+> - [Lateral Movement Detection](https://www.jpcert.or.jp/english/pub/sr/20170612ac-ir_research_en.pdf)
+> - [Sysmon](https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon) with [Example starting Config](https://github.com/SwiftOnSecurity/sysmon-config)
 
