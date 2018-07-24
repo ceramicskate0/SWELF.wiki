@@ -30,3 +30,5 @@ REF: https://github.com/danielbohannon/Revoke-Obfuscation
 * [Living of the Land repo](https://github.com/api0cradle/LOLBAS)
 
 * [Testing and Reference repo](https://github.com/redcanaryco/atomic-red-team)
+
+* [Red Team Tricks Central](https://attack.mitre.org/wiki/Technique_Matrix)
