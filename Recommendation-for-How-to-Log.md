@@ -3,6 +3,8 @@ In the Windows World [Logging](https://msdn.microsoft.com/en-us/library/windows/
 * Word of advise unless your system is super fast leave logging of permission usage and process tracking alone. Consider Sysmon.
 Want more follow this [Link](https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Tools-Information)
 
+> [Microsoft Recommendations can be found here](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/plan/appendix-l--events-to-monitor)
+
 Reference Sites/Good reads on what other think you should log:
 
 > - https://www.malwarearchaeology.com/cheat-sheets
