@@ -59,7 +59,7 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 
 7. **not_in_log**: It will search the eventlog in search command (must have event log name). It will search to see if it does not contain information.
 
-8. **log_level:** Will extract logs by the severity assigned to it in windows eventlog. (Warning,Critical,Information,etc...)
+8. **log_level: ~EventLog Name~** Will extract logs by the severity assigned to it in windows eventlog. (Warning,Critical,Information,etc...)(must have event log name) (v 0.3.0.0 and later)
 
 ## Commands Info:
  count':'{Term or statement to count}':'{Number of times in log before its a counted event}   
