@@ -15,6 +15,8 @@ Commands:
 
   **central_app_config** ={http://{IP or URL with or without uncommonport socket}/DirPath to dir containing config files}
 
+  **central_plugin_search_config** ={http://{IP or URL with or without uncommonport socket}/DirPath to dir containing Search file}
+
   **central_search_config**={http://{IP or URL with or without uncommonport socket}/DirPath to dir containing search files}
 
  **log_level**  ={It will search windows event log for severity level of event log and return just those logs}{ "verbose","infomrtaion","warning","critical"}
