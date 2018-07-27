@@ -73,11 +73,12 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 
     - (it will evaluate the largest one)
     - (Only works for Sysmon Logs)
-
     - (Available in Version 0.1.0.6 and later)
  
- commandline_contains':'{The string in only the command line that you want to forward (Only works for Sysmon Logs)} 
+ commandline_contains':'{The string in only the command line that you want to forward} 
+
     - (Available in Version 0.1.0.6 and later)
+    - (Only works for Sysmon Logs)
  
  regex':'{Regex string} 
 
