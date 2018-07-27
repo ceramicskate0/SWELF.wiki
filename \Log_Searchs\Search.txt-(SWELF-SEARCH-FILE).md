@@ -51,11 +51,23 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 
 3. **commandline_length**:{Min num of occurances}
 
+    - (it will evaluate the largest one)
+
+    - (Only works for Sysmon Logs)
+
+    - (Available in Version 0.1.0.6 and later)
+
 4. **commandline_contains**:{string to find}:{Min num of occurances}
+
+    - (Available in Version 0.1.0.6 and later)
+
+    - (Only works for Sysmon Logs)
 
 5. **commandline_count**:{Min num of occurances}
 
 6. **regex**:{Create your own Regular Expression}
+
+    - (Available in Version 0.1.0.9 and later)
 
 7. **not_in_log**: It will search the eventlog in search command (must have event log name). 
 
@@ -64,25 +76,8 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 8. **log_level:** {Log Severity Level} ~ EventLog Name ~ 
 
     - Will extract logs by the severity assigned to it in windows eventlog. (Warning,Critical,Information,etc...)(must have event log name) 
+
     - (v 0.3.0.0 and later)
-
-## Commands Info:
- count':'{Term or statement to count}':'{Number of times in log before its a counted event}   
- 
- commandline_length':'{Number of chars in either target or parent commandline argument} 
-
-    - (it will evaluate the largest one)
-    - (Only works for Sysmon Logs)
-    - (Available in Version 0.1.0.6 and later)
- 
- commandline_contains':'{The string in only the command line that you want to forward} 
-
-    - (Available in Version 0.1.0.6 and later)
-    - (Only works for Sysmon Logs)
- 
- regex':'{Regex string} 
-
-    - (Available in Version 0.1.0.9 and later)
 
 ## [Examples:](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
 **example:** eventdata_length:200  
