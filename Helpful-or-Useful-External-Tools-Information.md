@@ -9,7 +9,7 @@ None of the projects below have i created or maintain.
 REF: https://docs.microsoft.com/en-us/powershell/wmf/5.0/audit_script
 
 ## **Windows Defender Exploit Guard**
-* If unable to use in prevention manner an audit mode exists for the products detection's (most of them). A reference by Micorsoft can be found at link below.
+* Windows Defender Exploit Guard (Windows Defender EG) is a new set of host intrusion prevention capabilities for Windows 10, allowing you to manage and reduce the attack surface of apps. If unable to use it in a prevention manner an audit mode exists for most of the products detection's (most of them). A reference by Microsoft can be found at link below.
 
 REF: https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-exploit-guard/exploit-protection-exploit-guard
 
