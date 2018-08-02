@@ -8,6 +8,11 @@ None of the projects below have i created or maintain.
 
 REF: https://docs.microsoft.com/en-us/powershell/wmf/5.0/audit_script
 
+## **Windows Defendere Exploit Guard**
+* If unable to use in prevention manner an audit mode exists for the products detection's (most of them). A reference by Micorsoft can be found at link below.
+
+REF: https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-exploit-guard/exploit-protection-exploit-guard
+
 ## **Detect Injected Thread:**
 * Used for Memory resident malware (fileless malware) often uses a form of memory injection to get code execution. Get-InjectedThread looks at each running thread to determine if it is the result of memory injection.
 
