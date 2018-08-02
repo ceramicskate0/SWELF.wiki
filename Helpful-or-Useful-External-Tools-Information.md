@@ -8,7 +8,7 @@ None of the projects below have i created or maintain.
 
 REF: https://docs.microsoft.com/en-us/powershell/wmf/5.0/audit_script
 
-## **Windows Defendere Exploit Guard**
+## **Windows Defender Exploit Guard**
 * If unable to use in prevention manner an audit mode exists for the products detection's (most of them). A reference by Micorsoft can be found at link below.
 
 REF: https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-exploit-guard/exploit-protection-exploit-guard
