@@ -29,6 +29,7 @@
 ## How to use SWELF
 
 [SWELF Usage](https://github.com/ceramicskate0/SWELF/wiki/How-to-use-SWELF)
+[SWELF Plugins](https://github.com/ceramicskate0/SWELF/wiki/Plugins)
 
 [Expanding SWELF through your own Plugins](https://github.com/ceramicskate0/SWELF/wiki/Plugins)
 
