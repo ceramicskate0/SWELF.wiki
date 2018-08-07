@@ -79,6 +79,15 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 
     - (v 0.3.0.0 and later)
 
+9. **search_multiple:** search_multiple:thing1`thing2`thing3 ~ EventLog Name(Not required) ~ EventID(Not required)
+
+    - Maxes at 19. Allows you to search each EventLog for up to 19 things.
+
+
+10. **network_connect:** network_connect:{Port}:{Program Name}
+
+    - Will only work on Sysmon Logs. Allows you to search on appname and/or port to track and fwd only network callouts.
+
 ## [Examples:](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
 **example:** eventdata_length:200  
  
@@ -96,4 +105,7 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 
 **example** not_in_log:svchost.exe -k ~ Microsoft-Windows-Sysmon/Operational ~
 
+**example** search_multiple:powershell`cmd~sysmon~
+
+**example** network_connect:443:powershell
 (Only works for Sysmon and Windows Powershell Logs)
