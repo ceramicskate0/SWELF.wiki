@@ -79,7 +79,7 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 
     - (v 0.3.0.0 and later)
 
-9. **search_multiple:** search_multiple: thing1 ` thing2 ` thing3 ~ EventLog Name(Not required) ~ EventID(Not required)
+9. **search_multiple:** search_multiple: thing1 ` thing2 ~ EventLog Name(Not required) ~ EventID(Not required)
 
     - Maxes at 19. Allows you to search each EventLog for up to 19 things.
 
