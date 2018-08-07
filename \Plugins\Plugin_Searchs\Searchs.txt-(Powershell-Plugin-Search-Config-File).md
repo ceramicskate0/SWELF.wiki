@@ -2,7 +2,7 @@
 
 ### Searchs.txt Format:
 
-**EXAMPLE:** {File Path to Powershell Script} ~ {SearchTerm} ~ {Powershell Script Arguments}
+**EXAMPLE:** {File Path to Powershell Script} ~ {SearchTerm Only} ~ {Powershell Script Arguments}
 
 1. 1st Part is the local file path to the script file (.ps1) on the endpoint 
 
@@ -12,10 +12,4 @@
 
 ~
 
-3. 3rd part is any arguements you wish to pass to the script.
-
-### Summary:
-
-> The Searching part of this config works just like [Searchs.txt](https://github.com/ceramicskate0/SWELF/wiki/%5CLog_Searchs%5CSearch.txt-(SWELF-SEARCH-FILE)) config works for EventLogs. 
-
-**C:\\..\\..\Log_Searchs\Search.txt**
+3. 3rd part is any arguments you wish to pass to the script.
