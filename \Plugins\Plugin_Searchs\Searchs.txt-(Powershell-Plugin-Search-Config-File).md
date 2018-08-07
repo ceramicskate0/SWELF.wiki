@@ -8,7 +8,7 @@
 
 ~
 
-2. 2nd Part is just like [Searchs.txt](https://github.com/ceramicskate0/SWELF/wiki/%5CLog_Searchs%5CSearch.txt-(SWELF-SEARCH-FILE)) config works for EventLogs. 
+2. 2nd Part is SearchTerm in script output Only. 
 
 ~
 
