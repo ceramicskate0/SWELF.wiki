@@ -2,7 +2,7 @@
 
 ### Searchs.txt Format:
 
-> **File Path to Powershell Script** ~ **SearchTerm/Command** ~ **Powershell Script Arguments**
+> **EXAMPLE:** **File Path to Powershell Script** ~ **SearchTerm/Command** ~ **Powershell Script Arguments**
 
 1. 1st Part is the local file path to the script file (.ps1) on the endpoint 
 
