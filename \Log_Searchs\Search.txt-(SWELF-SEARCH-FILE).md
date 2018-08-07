@@ -107,5 +107,8 @@ eventdata_length':'{Minimum chars in eventlog event data section (does this by c
 
 **example** search_multiple: powershell ` cmd ~ sysmon ~
 
+(the ` char will separate each term to search for. Up to 19 things to find a long that they all exists together in)
+
 **example** network_connect:443:powershell
+
 (Only works for Sysmon and Windows Powershell Logs)
