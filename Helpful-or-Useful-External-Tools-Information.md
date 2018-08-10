@@ -7,6 +7,7 @@ None of the projects below have i created or maintain.
 * Enabling this is required for full SWELF operation and for you the end user to get full visibility into what is going on with Powershell on your endpoint.
 
 REF: https://docs.microsoft.com/en-us/powershell/wmf/5.0/audit_script
+REF: https://www.youtube.com/watch?v=LNlxGXGJPl8&list=PL86LRT7At_ApvpCOiq450K6Cl7NDDgjGM&index=14
 
 ## **Windows Defender Exploit Guard**
 * Windows Defender Exploit Guard (Windows Defender EG) is a new set of host intrusion prevention capabilities for Windows 10, allowing you to manage and reduce the attack surface of apps. If unable to use it in a prevention manner an audit mode exists for most of the products detection's (most of them). A reference by Microsoft can be found at link below.
