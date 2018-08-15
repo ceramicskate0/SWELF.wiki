@@ -25,6 +25,12 @@ REF: https://gist.github.com/jaredcatkinson/23905d34537ce4b5b1818c3e6405c1d2
 
 REF:https://gist.github.com/dezhub/2875fa6dc78083cedeab10abc551cb58
 
+## **Get-Doppelgangers:**
+* Scans all processes for memory sections that are MEM_IMAGE but return ERROR_TRANSACTION_NOT_ACTIVE when querying the associated section file name object. This is typical for sections that are associated with rolled back transactions.
+
+REF:https://gist.github.com/dezhub/6d2a3ced01aaf081da841f4761455c5f
+
+
 ## **DeepBlueCLI:**
 DeepBlueCLI 2.0. Eric Conrad, Backshore Communications, LLC. deepblue at backshore dot net.
 
