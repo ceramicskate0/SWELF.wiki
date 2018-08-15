@@ -20,6 +20,11 @@ REF: https://docs.microsoft.com/en-us/windows/security/threat-protection/windows
 
 REF: https://gist.github.com/jaredcatkinson/23905d34537ce4b5b1818c3e6405c1d2
 
+## **Get-ClrReflection:**
+* Scans all processes for executables that are in memory regions of MEM_MAPPED type, PAGE_READWRITE permissions, and are not associated   with a file on disk. These criteria are consistent with memory-only CLR (.NET) reflection and are considered suspicious.
+
+REF:https://gist.github.com/dezhub/2875fa6dc78083cedeab10abc551cb58
+
 ## **DeepBlueCLI:**
 DeepBlueCLI 2.0. Eric Conrad, Backshore Communications, LLC. deepblue at backshore dot net.
 
