@@ -36,7 +36,7 @@ Commands:
  
  **example**(Dont Send Data): 
  
- **example**: outputformat=syslog
+ **example**: outputformat=keyvalue
 
  **example**: central_app_config=http://127.0.0.1:8080/SWELF/examples/Config/
 
