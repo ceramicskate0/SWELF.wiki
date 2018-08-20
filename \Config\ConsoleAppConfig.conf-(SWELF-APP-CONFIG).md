@@ -7,9 +7,9 @@
 
 Commands:
 
-  **Log_Collector**={IPv4 of place to send some form of eventlog over port 514}
+  **Log_Collector**={IPv4 of place to send some form of eventlog over port 514 by default} (SWELF in versions after 0.3.4.0 will use the following format to send logs to any port) 127.0.0.1:515 or 127.0.0.1:{Any port you want over udp}
   
-  **Log_Collector1-5**={IPv4 of place to send some form of eventlog over port 514}
+  **Log_Collector1-5**={IPv4 of place to send some form of eventlog over port 514 by default}(SWELF in versions after 0.3.4.0 will use the following format to send logs to any port) 127.0.0.1:515 or 127.0.0.1:{Any port you want over udp}
   
   **output_format**={"xml" or "data" or "syslog" or "syslogxml"}
 
@@ -27,7 +27,9 @@ Commands:
  **example**(Send Data): Log_Collector=10.0.0.3
  
  **example**(Send Data): Log_Collector1=10.0.0.1
- 
+
+ **example**(Send Data): Log_Collector1=10.0.0.1:515
+
  **example**(Send Data)(max collector number): Log_Collector5=10.0.0.2
  
  **example**(Dont Send Data): Log_Collector=
