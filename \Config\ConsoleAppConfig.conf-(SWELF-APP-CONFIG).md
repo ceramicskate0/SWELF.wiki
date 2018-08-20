@@ -11,7 +11,7 @@ Commands:
   
   **Log_Collector1-5**={IPv4 of place to send some form of eventlog over port 514 by default}(SWELF in versions after 0.3.4.0 will use the following format to send logs to any port) 127.0.0.1:515 or 127.0.0.1:{Any port you want over udp}
   
-  **output_format**={"xml" or "data" or "syslog" or "syslogxml"}
+  **output_format**={"xml" or "data" or "syslog" or "syslogxml" or "keyvalue"}
 
   **central_app_config** ={http://{IP or URL with or without uncommonport socket}/DirPath to dir containing config files}
 
