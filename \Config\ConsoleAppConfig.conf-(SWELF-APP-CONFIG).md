@@ -21,8 +21,9 @@ Commands:
 
  **log_level**  ={It will search windows event log for severity level of event log and return just those logs}{ "verbose","infomrtaion","warning","critical"}
 
+ **ouput_hashs** Putting this on any line in the config file will tell app to output hashs.txt file to SWELF.exe current directory. File contains hashs from Sysmon logs.
 
-### EXAMPLE:
+ **ouput_ips**  Putting this on any line in the config file will tell app to output ips.txt file to SWELF.exe current directory. File contains all ips from all logs searched.
 
  **example**(Send Data): Log_Collector=10.0.0.3
  
