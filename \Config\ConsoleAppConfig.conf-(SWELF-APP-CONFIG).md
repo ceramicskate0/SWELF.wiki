@@ -39,7 +39,7 @@ Commands:
  
  **example**: outputformat=keyvalue
 
- **example**: central_app_config=http://http://127.0.0.1/SWELF/Config/
+ **example**: central_app_config=http://127.0.0.1/SWELF/Config/
 
  **example**: central_search_config=http://127.0.0.1/SWELF/Log_Searchs/
 
