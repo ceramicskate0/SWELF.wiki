@@ -21,5 +21,5 @@
 ### IMPORTANT NOTE:
 > When central configuration is utilized for plugins I left it to you to get the scripts to the endpoint to execute.  
 
-[Useful Plugins](https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Tools-Information)
+> [Useful Plugins](https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Tools-Information)
  
