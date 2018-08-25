@@ -36,4 +36,6 @@
 
 ## Places to start for Plugins:
 
+[Helpful Plugins](https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Tools-Information)
+
 https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Tools-Information
