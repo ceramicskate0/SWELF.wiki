@@ -5,7 +5,7 @@
 > This file provides configuration information to the application on.
 
 
-Commands:
+### Commands:
 
   **Log_Collector**={IPv4 of place to send some form of eventlog over port 514 by default} (SWELF in versions after 0.3.4.0 will use the following format to send logs to any port) 127.0.0.1:515 or 127.0.0.1:{Any port you want over udp}
   
@@ -51,3 +51,6 @@ Commands:
  **example**: output_hashs=true
 
  **example**: output_ips=true
+
+SideNotes:
+- [Central Configuration](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Central-Configuration)
