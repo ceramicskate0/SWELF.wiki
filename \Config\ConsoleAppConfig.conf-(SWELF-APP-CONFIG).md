@@ -39,7 +39,12 @@ Commands:
  
  **example**: outputformat=keyvalue
 
- **example**: central_app_config=http://127.0.0.1:8080/SWELF/examples/Config/
+ **example**: central_app_config=http://http://127.0.0.1/SWELF/Config/
+
+ **example**: central_search_config=http://127.0.0.1/SWELF/Log_Searchs/
+
+ **example**: central_plugin_search_config=http://127.0.0.1:8080/SWELF/Plugins/Plugin_Searchs/
+- Dont worry the port 8080 is optional its here to show that port doesnt matter if it can reach it.
 
  **example**: log_level=infomrtaion
 
