@@ -32,17 +32,17 @@ REF:https://gist.github.com/dezhub/6d2a3ced01aaf081da841f4761455c5f
 
 
 ## **DeepBlueCLI:**
-DeepBlueCLI 2.0. Eric Conrad, Backshore Communications, LLC. deepblue at backshore dot net.
+* DeepBlueCLI 2.0. Eric Conrad, Backshore Communications, LLC. deepblue at backshore dot net.
 
 REF: https://github.com/sans-blue-team/DeepBlueCLI
 
 ## **Revoke Obfuscation:**
-Revoke-Obfuscation is a PowerShell v3.0+ compatible PowerShell obfuscation detection framework.
+* Revoke-Obfuscation is a PowerShell v3.0+ compatible PowerShell obfuscation detection framework.
 
 REF: https://github.com/danielbohannon/Revoke-Obfuscation
 
 ## **SWELF Desktop Alerts**
-I had a need to be alerted on my desktop when SWELF found something so I wrote something to do that. It will fire via a Scheduled task linked to an event log ID produced by SWELF. I pass what I want it to say via commandline args to the application. Now I have desktop notifications for SWELF detected events.
+* I had a need to be alerted on my desktop when SWELF found something so I wrote something to do that. It will fire via a Scheduled task linked to an event log ID produced by SWELF. I pass what I want it to say via commandline args to the application. Now I have desktop notifications for SWELF detected events.
 
 REF: https://github.com/ceramicskate0/App_to_Fire_Balloon_Tip_on_passed_CMD_Args
 
