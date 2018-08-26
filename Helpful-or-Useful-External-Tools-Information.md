@@ -41,12 +41,12 @@ Revoke-Obfuscation is a PowerShell v3.0+ compatible PowerShell obfuscation detec
 
 REF: https://github.com/danielbohannon/Revoke-Obfuscation
 
-# **References on where to start finding what to hunt for (Searchs.txt):**
-
 ## **SWELF Desktop Alerts**
 I had a need to be alerted on my desktop when SWELF found something so I wrote something to do that. It will fire via a Scheduled task linked to an event log ID produced by SWELF. I pass what I want it to say via commandline args to the application. Now I have desktop notifications for SWELF detected events.
 
 REF: https://github.com/ceramicskate0/App_to_Fire_Balloon_Tip_on_passed_CMD_Args
+
+# **References on where to start finding what to hunt for (Searchs.txt):**
 
 ### Help/starting place for Log Hunting
 
