@@ -34,6 +34,8 @@
 
 [Expanding SWELF through your own Plugins](https://github.com/ceramicskate0/SWELF/wiki/Plugins)
 
+[I want GUI Alerts](https://github.com/ceramicskate0/App_to_Fire_Balloon_Tip_on_passed_CMD_Args)
+
 ## Places to start for Plugins:
 
 [Helpful Plugins](https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Tools-Information)
