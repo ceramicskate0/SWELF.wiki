@@ -1,4 +1,4 @@
-## Searching:
+# Searching Event Logs:
 [Example Config](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
 
 ### Command Change Summary:
