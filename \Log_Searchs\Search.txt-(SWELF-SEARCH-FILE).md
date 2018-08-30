@@ -3,13 +3,13 @@
 ***
 
 ### Command Change Summary:
-> Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. 
+     Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. 
 
 ## Searching Syntax:
-> ~ is "Tilde Char".
-App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search. 
+- ~ is "Tilde Char".
+- App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search. 
 
-> {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde Char" {EventLogName} "Tilde Char" {EventID}
+- {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde Char" {EventLogName} "Tilde Char" {EventID}
 
 # General Searching:
 > Any combination of the following as long as they are in order. 
@@ -47,10 +47,10 @@ App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more
 
 
 # Search Commands:
-> All commands in format required Below:
+     All commands in format required Below:
 
 ## Searching Command Syntax:
-> The syntax is generally layed out in the command ':' {Value} ':' {Value}
+     The syntax is generally layed out in the command ':' {Value} ':' {Value}
 
 ### List Of Search Commands:
 1. **count**:{string to find}:{Min num of occurances}
