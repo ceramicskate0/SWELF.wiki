@@ -1,18 +1,19 @@
 # Searching Event Logs:
-[Example Config](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
+
+***
 
 ### Command Change Summary:
 > Search commands can be combined in v. 0.1.1.0 to apply to a single log source and/or eventid. 
 
-## Notes:
-~ is "Tilde Char".
-App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search.
+## Searching Syntax:
+> ~ is "Tilde Char".
+App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search. 
+> {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde Char" {EventLogName} "Tilde Char" {EventID}
 
 # General Searching:
 > Any combination of the following as long as they are in order. 
 > All commands in format required Below:
-
- {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde Char" {EventLogName} "Tilde Char" {EventID}
+> [Example Config](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
 
 **example:** powershell.exe "Tilde Char" microsoft-windows-sysmon/operational "Tilde Char" 1 
 (This will be used to search microsoft-windows-sysmon/operational logs for cmd.exe with event id 1)
@@ -39,10 +40,14 @@ App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more
 > {Search Commands in v 0.1.0.9}/{Search Term} "Tilde char" {EventLogName}  "Tilde char" {EventID}
 
 
+***
+
+
 # Search Commands:
 > All commands in format required Below:
 
-eventdata_length':'{Minimum chars in eventlog event data section (does this by counting chars in the entire EventData Part of any eventlog)}
+## Searching Command Syntax:
+> The syntax is generally layed out in the command ':' {Value} ':' {Value}
 
 ### List Of Search Commands:
 1. **count**:{string to find}:{Min num of occurances}
