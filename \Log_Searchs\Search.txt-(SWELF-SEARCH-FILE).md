@@ -8,11 +8,14 @@
 ## Searching Syntax:
 > ~ is "Tilde Char".
 App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search. 
+
 > {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde Char" {EventLogName} "Tilde Char" {EventID}
 
 # General Searching:
 > Any combination of the following as long as they are in order. 
+
 > All commands in format required Below:
+
 > [Example Config](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
 
 **example:** powershell.exe "Tilde Char" microsoft-windows-sysmon/operational "Tilde Char" 1 
