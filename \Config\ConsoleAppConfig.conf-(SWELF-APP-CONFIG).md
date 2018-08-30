@@ -2,7 +2,7 @@
 
 ### Summary:
 
-> This file provides configuration information to the application on.
+     This file provides configuration information to the application on.
 
 
 ### Commands:
