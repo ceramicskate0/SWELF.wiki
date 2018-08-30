@@ -1,10 +1,11 @@
-# Plugin Searchs.txt
+# Plugin Searchs.txt (Plugin Searching File)
 
-### Searchs.txt Format:
+## Plugin Searching Syntax:
 
-**EXAMPLE:** {File Path to Powershell Script} ~ {SearchTerm Only} ~ {Powershell Script Arguments}
+- {File Path to Powershell Script} ~ {SearchTerm Only} ~ {Powershell Script Arguments}
 
-Searching Break Down:
+## Searching Break Down:
+
 > Part 1. 1st Part is the local file path to the script file (.ps1) on the endpoint 
 
 ~
@@ -15,5 +16,5 @@ Searching Break Down:
 
 >Part 3. 3rd part is any arguments you wish to pass to the script.
 
-Helpful Materials:
-Link to Run Helper Ps1 files for popular scripts https://github.com/ceramicskate0/SWELF-PluginHelpers
+## Helpful Materials:
+- Link to Run Helper Ps1 files for popular scripts https://github.com/ceramicskate0/SWELF-PluginHelpers
