@@ -5,7 +5,7 @@
 > SWELF Plugins are simply Powershell (.ps1) scripts that are executed by SWELF and then any output that the script has is sent as a log in the format you specify. The scripts are forced through AMSI and if the Microsoft AMSI (which could also plugin to you endpoint AV) module says its safe it is allowed to run. If its found to be malware SWELF will make sure you know.
 
 ### Plugins Layout:
-- The directory of what you want SWELF to find in the output (just like Event Log) 
+> The directory of what you want SWELF to find in the output (just like Event Log) 
 
 **C:\\..\\..\Plugins\Plugin_Searchs**
 
