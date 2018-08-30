@@ -9,14 +9,14 @@
 
 **C:\\..\\..\Plugins\Plugin_Searchs**
 
-- The folder that tells SWELF where to find the Powershell seachs file is here. Including Whitelists.
+> The folder that tells SWELF where to find the Powershell seachs file is here. Including Whitelists.
 
 **C:\\..\\..\Plugins\Plugin_Searchs\Searchs.txt** 
 
-- All the Scripts that SWELF is to run as Plugins must be in this directory 
+> All the Scripts that SWELF is to run as Plugins must be in this directory 
 
 **C:\\..\\..\Plugins\Scripts**
-- This is where SWELF will look on the local machine for the plugins/scripts it is to run. It will not look anywhere else. You must place the scripts and anything they need in this location. 
+> This is where SWELF will look on the local machine for the plugins/scripts it is to run. It will not look anywhere else. You must place the scripts and anything they need in this location. 
 
 ### IMPORTANT NOTE:
 > When central configuration is utilized for plugins I left it to you to get the scripts to the endpoint to execute.  
