@@ -53,4 +53,5 @@
  **example**: output_ips=true
 
 ### SideNotes:
-     [Central Configuration](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Central-Configuration)
+
+> [Central Configuration](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Central-Configuration)
