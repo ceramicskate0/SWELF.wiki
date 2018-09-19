@@ -1,6 +1,6 @@
-**How to use SWELF in production as a Scheduled Task (No commandline args will be accepted).**
+**How to use SWELF in production (No commandline args will be accepted).**
 
-1. SWELF is designed primarily to be run as a scheduled task. ([WHY?](https://msdn.microsoft.com/en-us/library/windows/desktop/aa382140(v=vs.85).aspx)). This primarily avoids some security concerns, password exposure issues, UAC issues, and permission issues for me the developer and provides you the user a native secure way to run a exe in a high integrity context without exposing the credentials (assuming proper security configurations are applied to the OS). 
+1. SWELF is designed primarily to be run as a scheduled task (But its really up to you on when and how to execute it (any autorun will work)) . ([WHY?](https://msdn.microsoft.com/en-us/library/windows/desktop/aa382140(v=vs.85).aspx)). This primarily avoids some security concerns, password exposure issues, UAC issues, and permission issues for me the developer and provides you the user a native more secure way to run a exe in a high integrity context without exposing the credentials (assuming proper security configurations are applied to the OS). 
 This also allow you the Admin to determine how often you want logs or the program to run without needing to configure the application. Additionally, this allow for better and easier GPO based deployments and implementations. This even allows you the admin on a Windows 10 machine the ability to forcably deny SWELF the ability to run its Plugins via Exploit Protection.
  
 Want to know how See [The Docs:](https://github.com/ceramicskate0/SWELF/wiki/Knowledge-Base-Stuff:)
