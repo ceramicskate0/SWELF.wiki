@@ -1,11 +1,17 @@
 ## **ConsoleAppConfig.conf**
 
-### Summary:
+***
 
-     This file provides configuration information to the application on.
+### **Summary:**
+
+***
+
+     This page provides configuration information and examples for the application.
 
 
-### Commands:
+### **Commands:**
+
+***
 
   **Log_Collector**
 
@@ -93,5 +99,7 @@
  **example**: output_ips=true
 
 ### SideNotes:
+
+***
 
 > [Central Configuration](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Central-Configuration)
