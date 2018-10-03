@@ -18,4 +18,4 @@ Currently testing on windows 10 with configured Device Guard/app whitelisting, U
 
 ### **APP Security:**
 
-Security Testing and Security Improvements being pushed in 0.5.0.0 release.
+Security Testing and Security Improvements being pushed in 0.4.0.0 release.
