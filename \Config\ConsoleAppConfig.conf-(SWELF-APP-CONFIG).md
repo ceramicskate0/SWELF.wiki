@@ -15,7 +15,7 @@
 
   **Log_Collector**
 
-     IPv4 of place to send some form of eventlog over port 514 by default
+     IPv4 of place to send some form of eventlog over port of your choosing(default udp/514)
 
      (SWELF in versions after 0.3.4.0 will use the following format to send logs to any port) 
      
@@ -23,7 +23,7 @@
   
   **Log_Collector1-5**
 
-     IPv4 of place to send some form of eventlog over port 514 by default
+     IPv4 of place to send some form of eventlog over port of your choosing(default udp/514)
 
      (SWELF in versions after 0.3.4.0 will use the following format to send logs to any port) 
      
