@@ -9,11 +9,19 @@
 
   **Log_Collector**
 
-     {IPv4 of place to send some form of eventlog over port 514 by default} (SWELF in versions after 0.3.4.0 will use the following format to send logs to any port) 127.0.0.1:515 or 127.0.0.1:{Any port you want over udp}
+     {IPv4 of place to send some form of eventlog over port 514 by default}
+
+     (SWELF in versions after 0.3.4.0 will use the following format to send logs to any port) 
+     
+     127.0.0.1:515 or 127.0.0.1:{Any port you want over udp}
   
   **Log_Collector1-5**
 
-     {IPv4 of place to send some form of eventlog over port 514 by default}(SWELF in versions after 0.3.4.0 will use the following format to send logs to any port) 127.0.0.1:515 or 127.0.0.1:{Any port you want over udp}
+     {IPv4 of place to send some form of eventlog over port 514 by default}
+
+     (SWELF in versions after 0.3.4.0 will use the following format to send logs to any port) 
+     
+     127.0.0.1:515 or 127.0.0.1:{Any port you want over udp}
   
   **output_format**
 
@@ -21,11 +29,15 @@
 
   **central_app_config** 
 
-     {http://{IP or URL with or without uncommonport socket}/DirPath to dir containing config files}
+     {http://{IP or URL with or without uncommonport socket}
+
+     /DirPath to dir containing config files}
 
   **central_plugin_search_config** 
 
-     {http://{IP or URL with or without uncommonport socket}/DirPath to dir containing Search file}
+     {http://{IP or URL with or without uncommonport socket}
+
+     /DirPath to dir containing Search file}
 
   **central_search_config**
 
@@ -33,15 +45,23 @@
 
  **log_level**  
 
-     {It will search windows event log for severity level of event log and return just those logs}{ "verbose","infomrtaion","warning","critical"}
+     {It will search windows event log for severity level of event log and return just those logs}
+
+     { "verbose","infomrtaion","warning","critical"}
 
  **output_hashs**
 
-     Putting this on any line in the config file will tell app to output hashs.txt file to SWELF.exe current directory. File contains hashs from Sysmon logs. Format is output_hashs={Something}
+     Putting this on any line in the config file will tell app to output hashs.txt file to SWELF.exe current directory.                
+
+     File contains hashs from Sysmon logs.
+ 
+     Format is output_hashs={Something}
 
  **output_ips**
 
-     Putting this on any line in the config file will tell app to output ips.txt file to SWELF.exe current directory. File contains all ips from all logs searched.Format is output_ips={Something}
+     Putting this on any line in the config file will tell app to output ips.txt file to SWELF.exe current directory. 
+
+     File contains all ips from all logs searched.Format is output_ips={Something}
 
 ***
 
