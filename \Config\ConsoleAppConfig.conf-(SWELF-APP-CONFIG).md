@@ -25,6 +25,8 @@
 
  **output_ips**  Putting this on any line in the config file will tell app to output ips.txt file to SWELF.exe current directory. File contains all ips from all logs searched.Format is output_ips={Something}
 
+***
+
  **example**(Send Data): Log_Collector=10.0.0.3
  
  **example**(Send Data): Log_Collector1=10.0.0.1
