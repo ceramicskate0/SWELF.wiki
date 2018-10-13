@@ -3,18 +3,16 @@
 1. .Net 4.5.2 or newer
 
 ## Execution Requirements:
-- Require rights for proper function (local admin is recommended and needed to read eventlog since the patch the UAC bypass       
-issue)
-- SWELF will not require network rights
-- SWELF will require domain anything. 
-- Execution of application by trigger in OS (reg,scheduled task, anything in autoruns really)
-- Send Log data over 514/UDP to IP in config file you specify.
+- Requires local admin rights for proper function (local admin is recommended and needed to read eventlog and do other configuration things)      
+- SWELF will not require network rights (unless you want to forward logs)
+- SWELF will not require domain anything. (unless run as domain account (DONT DO IT))
+- Execution of application by trigger in OS (reg,scheduled task, almost anything in autoruns really)
+- Send Log data over 514/UDP to IP:port in config file you specify.
 - Read from disk and any location on local machine you want it to.
-- App will read and write eventlogs  
-- Launch child processes (Powershell if plugin options are used) (If you dont want that you can limit it in Windows 10 via exploit protection).
+- App will read configured event logs and write its own eventlogs  
+- Launch child processes (Powershell.exe if plugin options are used) (If you dont want that you can limit it in Windows 10 via exploit protection).
 - App will run in its execution account
-- App will write and function in its current folder
-- App will remove local logs read in and processed
+- App will need write permission only to its own folder and its own sub directories) (NO ONE ELSE WILL)
 - App will read whats its told in config file and forward that to where its configured
 - If app is not configured to send log data and no IP given app default is 127.0.0.1  
 
