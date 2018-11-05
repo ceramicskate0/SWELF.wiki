@@ -41,6 +41,15 @@ REF: https://github.com/sans-blue-team/DeepBlueCLI
 
 REF: https://github.com/danielbohannon/Revoke-Obfuscation
 
+## **You want SWELFs creator centrally config SWELF for you (at your own risk of course)**
+* Use these URL's:
+- https://ceramicskate0.github.io/SWELF/examples/Log_Searchs/Searchs.txt 
+- https://ceramicskate0.github.io/SWELF/examples/Log_Searchs/Whitelist_Searchs.txt
+- https://ceramicskate0.github.io/SWELF//examples/Config/ConsoleAppConfig.conf
+
+REF: https://github.com/ceramicskate0/SWELF/wiki/SWELF-Central-Configuration
+
+
 ## **SWELF Desktop Alerts**
 * I had a need to be alerted on my desktop when SWELF found something so I wrote something to do that. It will fire via a Scheduled task linked to an event log ID produced by SWELF. I pass what I want it to say via commandline args to the application. Now I have desktop notifications for SWELF detected events.
 
