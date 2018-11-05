@@ -10,11 +10,11 @@ To properly configure the web server and SWELF app to allow SWELF to complete th
 
 **Central Config Commands for the [ConsoleAppConfig.conf](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5CConsoleAppConfig.conf-(SWELF-APP-CONFIG)) are as follow:**
 
-     - central_app_config
+     central_app_config
 
-     - central_search_config
+     central_search_config
 
-     - central_plugin_search_config
+     central_plugin_search_config
 
 **Sidenotes**:
 
