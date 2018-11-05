@@ -8,7 +8,7 @@ To properly configure the web server and SWELF app to allow SWELF to complete th
 
 > For example hxxp://192[.]168[.]56[.]101:8080/SWELF/examples/Config/.The URL is defanged by the way. This will tell it to use only central configuration options for the local configuration folder.
 
-**Central Config Commands for the ConsoleAppConfig.conf are as follow:**
+**Central Config Commands for the [ConsoleAppConfig.conf](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5CConsoleAppConfig.conf-(SWELF-APP-CONFIG)) are as follow:**
 
      - central_app_config
 
