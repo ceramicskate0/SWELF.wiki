@@ -16,6 +16,8 @@ To properly configure the web server and SWELF app to allow SWELF to complete th
 
      central_plugin_search_config
 
+     central_whitelist_search_config
+
 **Sidenotes**:
 
 - Currently SWELF central configuration only works for the search,plugin search, and appconfig folders and its files. 
