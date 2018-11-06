@@ -37,19 +37,27 @@
 
      http://{IP or URL with or without uncommonport socket
 
-     /DirPath to dir containing config files
+     /DirPath to dir containing config files or file path
+
 
   **central_plugin_search_config** 
 
      http://IP or URL with or without uncommon port socket
 
-     /DirPath to dir containing Search file
+     /DirPath to dir containing Search file or file path
+
 
   **central_search_config**
 
      http://IP or URL with or without uncommonport socket
 
-     /DirPath to dir containing search files
+     /DirPath to dir containing search files or file path
+
+
+**central_whitelist_search_config**
+     http://IP or URL with or without uncommonport socket
+
+     /DirPath to dir containing search files or file path
 
  **log_level**  
 
