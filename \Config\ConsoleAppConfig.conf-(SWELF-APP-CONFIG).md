@@ -59,7 +59,7 @@
 
      /DirPath to dir containing search files or file path
 
- **log_level**  
+ **logging_level**  
 
      It will search windows event log for severity level of event log and return just those logs
 
