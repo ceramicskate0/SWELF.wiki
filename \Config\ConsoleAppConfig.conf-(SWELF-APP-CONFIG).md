@@ -68,6 +68,7 @@
  **output_hashs**
 
      Putting this on any line in the config file will tell app to output hashs.txt file to SWELF.exe current directory.                
+     To not do this do not set or include the option in config.     
 
      File contains hashs from Sysmon logs.
  
@@ -76,8 +77,23 @@
  **output_ips**
 
      Putting this on any line in the config file will tell app to output ips.txt file to SWELF.exe current directory. 
+     To not do this do not set or include the option in config.     
 
      File contains all ips from all logs searched.Format is output_ips={Something}
+
+ **transport_protocol**
+
+     Tells SWELF to send data to a port you specify (or 514 by default) in either tcp or UDP (UDP is default).   
+     To not do this do not set or include the option in config.     
+
+     tcp OR udp (to be released in 0.4.3.0)(if not defined udp is default)
+
+ **delete_local_log_files_when_done**
+
+     If this value equals anything SWELF assumes you want to remove any file that it has read and sent the log off from.       
+     To not do this do not set or include the option in config.     
+
+     (to be released in 0.4.3.0)(if not defined do nothing is default, if defined with anything it will remove)
 
 ***
 
