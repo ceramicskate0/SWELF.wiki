@@ -93,7 +93,12 @@
      If this value equals anything SWELF assumes you want to remove any file that it has read and sent the log off from.       
      To not do this do not set or include the option in config.     
 
-     (to be released in 0.4.3.0)(if not defined do nothing is default, if defined with anything it will remove)
+     (to be released in 0.4.3.0 and later)(if not defined do nothing is default, if defined with anything it will remove)
+
+  **check_service_up**
+
+     You tell SWELF which app you want to monitor are in the "running" state at SWELF start. For Example "Sysmon". SWELF expects the name to be the "Service Name" as seen in the services plugin to mmc.exe.
+     (to be released in 0.4.4.0 and later)
 
 ***
 
@@ -123,6 +128,8 @@
  **example**: output_hashs=true
 
  **example**: output_ips=true
+
+ **example**: check_service_up=Sysmon
 
 ### SideNotes:
 
