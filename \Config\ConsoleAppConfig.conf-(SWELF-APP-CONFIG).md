@@ -131,6 +131,8 @@
 
  **example**: check_service_up=Sysmon
 
+ **example**: check_service_up=Sysmon64
+
 ### SideNotes:
 
 ***
