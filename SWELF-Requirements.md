@@ -7,7 +7,7 @@
 - SWELF will not require network rights (unless you want to forward logs)
 - SWELF will not require domain anything. (unless run as domain account (DONT DO IT))
 - Execution of application by trigger in OS (reg,scheduled task, almost anything in autoruns really)
-- Send Log data over 514/UDP to IP:port in config file you specify.
+- Send Log data over 514/UDP (by default) or to IP:port in config file you specify.
 - Read from disk and any location on local machine you want it to.
 - App will read configured event logs and write its own eventlogs  
 - Launch child processes (Powershell.exe if plugin options are used) (If you dont want that you can limit it in Windows 10 via exploit protection).
