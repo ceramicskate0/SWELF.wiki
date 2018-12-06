@@ -55,6 +55,13 @@ REF: https://github.com/ceramicskate0/SWELF/wiki/SWELF-Central-Configuration
 
 REF: https://github.com/ceramicskate0/App_to_Fire_Balloon_Tip_on_passed_CMD_Args
 
+
+## **Autoruns Plugin (An Idea)**
+* So you want to run Sysinternal Autoruns every time SWELF does and send it as a log but dont want to do it yourself. You want it like all the other SWELF Plugins (as a log). Well a starting point for doing this yourself could be the information below. I also have a batch script as a Repo (https://github.com/ceramicskate0/Scripts/blob/master/WindowsBatch/CollectAutoRunsRemote.cmd) that will pull them remotely. Both are great places to start when you make your own. I dont recommend just copy paste run here, **MAKE ONE THAT WORKS FOR YOU!**
+
+REF: https://github.com/palantir/windows-event-forwarding/tree/master/AutorunsToWinEventLog
+
+
 # **References on where to start finding what to hunt for (Searchs.txt):**
 
 ### Help/starting place for Log Hunting
