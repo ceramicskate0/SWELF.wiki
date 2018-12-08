@@ -17,5 +17,3 @@
      Warning
      Critical
      FailureAudit (Highest)
-
-To be documented in 0.5.0.0 release
