@@ -3,7 +3,7 @@
      DateTime= " DateTime.Now " 
      SourceComputer= " ComputerName"  
      Severity= "LogSeverity" 
-     MethodInCode= MethodNameInCode " 
+     MethodInCode= " MethodNameInCode " 
      Message= " Error Message"  
      LogSeverity 
      EventID
