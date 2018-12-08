@@ -5,7 +5,7 @@
      Severity= "LogSeverity" 
      MethodInCode= " MethodNameInCode " 
      Message= " Error Message"  
-     " LogSeverity"  
+     Severity= " LogSeverity"  
      " EventID" 
 
 * SWELF EventID List Can be found [HERE](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Event-ID's)
