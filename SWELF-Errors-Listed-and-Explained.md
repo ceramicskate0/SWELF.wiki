@@ -1,10 +1,10 @@
 ## SWELF Error/Output Logging Format:
 
-     DateTime= DateTime.Now 
-     SourceComputer= Settings.ComputerName 
-     Severity= LogSeverity 
-     MethodInCode= MethodNameInCode 
-     Message= Message 
+     DateTime= " DateTime.Now " 
+     SourceComputer= " ComputerName"  
+     Severity= "LogSeverity" 
+     MethodInCode= MethodNameInCode " 
+     Message= " Error Message"  
      LogSeverity 
      EventID
 
