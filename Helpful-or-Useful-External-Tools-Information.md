@@ -66,6 +66,8 @@ REF: https://github.com/palantir/windows-event-forwarding/tree/master/AutorunsTo
 
 ### Help/starting place for Log Hunting
 
+* [Enable AMSI Eventlogging](https://gist.github.com/mattifestation/dfdd41e5020f4286e9b6486545abc359)
+
 * [Living of the Land repo](https://github.com/api0cradle/LOLBAS)
 
 * [Testing and Reference repo](https://github.com/redcanaryco/atomic-red-team)
