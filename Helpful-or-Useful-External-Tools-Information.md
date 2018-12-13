@@ -44,8 +44,8 @@ REF: https://github.com/danielbohannon/Revoke-Obfuscation
 ## **You want SWELFs creator centrally config SWELF for you (at your own risk of course)**
 * Use these URL's:
 - https://ceramicskate0.github.io/SWELF/examples/Log_Searchs/Searchs.txt 
-- https://ceramicskate0.github.io/SWELF/examples/Log_Searchs/Whitelist_Searchs.txt
-- https://ceramicskate0.github.io/SWELF//examples/Config/ConsoleAppConfig.conf
+- https://ceramicskate0.github.io/SWELF/examples/Log_Searchs/WhiteList_Searchs.txt
+- https://ceramicskate0.github.io/SWELF/examples/Config/ConsoleAppConfig.conf
 
 REF: https://github.com/ceramicskate0/SWELF/wiki/SWELF-Central-Configuration
 
