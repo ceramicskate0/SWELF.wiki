@@ -1,6 +1,9 @@
 # SWELF EVENT ID's
 * SWELF_MAIN_APP_ERROR_EVTID = 990
-* SWELF_Central_Config_Changed_EVTID = 994
+* SWELF_SEC_CHECK_FAIL= 991
+* TBD = 992
+* TBD = 993
+* SWELF_Central_Config_Change_EVTID = 994
 * SWELF_SuccessAudit_EVTID = 995
 * SWELF_Information_EVTID = 996
 * SWELF_WARNING_EVTID = 997
