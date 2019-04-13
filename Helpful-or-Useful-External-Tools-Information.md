@@ -15,6 +15,9 @@ REF: https://www.youtube.com/watch?v=LNlxGXGJPl8&list=PL86LRT7At_ApvpCOiq450K6Cl
 
 REF: https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-exploit-guard/exploit-protection-exploit-guard
 
+## Enable Task-Scheular Logging
+* wevtutil set-log Microsoft-Windows-TaskScheduler/Operational /enabled:true 
+
 ## **Detect Injected Thread:**
 * Used for Memory resident malware (fileless malware) often uses a form of memory injection to get code execution. Get-InjectedThread looks at each running thread to determine if it is the result of memory injection.
 
