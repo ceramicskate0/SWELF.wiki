@@ -73,3 +73,5 @@ REF: https://github.com/palantir/windows-event-forwarding/tree/master/AutorunsTo
 * [Testing and Reference repo](https://github.com/redcanaryco/atomic-red-team)
 
 * [Red Team Tricks Central](https://attack.mitre.org/wiki/Technique_Matrix)
+
+* [Video to Setup HELK (4/2019) AND setup advanced Windows Logging](https://www.youtube.com/watch?v=C2cgvpN44is)
