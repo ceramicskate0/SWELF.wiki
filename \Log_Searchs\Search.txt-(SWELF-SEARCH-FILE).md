@@ -62,13 +62,13 @@
 
     - (Available in Version 0.1.0.6 and later)
 
-4. **commandline_contains**:{string to find}:{Min num of occurances}
+4. **commandline_contains**:{Key Phrase/Word}:{Min num of occurances}
 
     - (Available in Version 0.1.0.6 and later)
 
     - (Only works for Sysmon Logs)
 
-5. **commandline_count**:{Min num of occurances}
+5. **commandline_count**:{Key Phrase/Word}:{Min num of occurances}
 
 6. **regex**:{Create your own Regular Expression}
 
