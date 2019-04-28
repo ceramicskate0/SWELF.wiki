@@ -1,8 +1,28 @@
 ## **ConsoleAppConfig.conf**
 
 ***
-
+ 
 ### **Summary:**
+| App Config Command| Example               | Notes |
+| ------------------|:----------------------| :-----|
+| log_collector     |log_collector=HostName| |
+| log_collector1    |log_collector1=127.0.0.1:514| |
+| log_collector2    |log_collector2=127.0.0.1:515| |
+| log_collector3    |log_collector3=127.0.0.1| |
+| log_collector4    |log_collector4=HostName:514| |
+| log_collector5    |log_collector5=127.0.0.1||
+| central_search_config| entral_search_config=https://ceramicskate0.github.io/SWELF/examples/Config/ConsoleAppConfig.conf ||
+|central_app_config  |central_app_config=https://ceramicskate0.github.io/SWELF/examples/Config/ConsoleAppConfig.conf ||
+|central_plugin_search_config|central_plugin_search_config =https://ceramicskate0.github.io/SWELF/examples/Config/ConsoleAppConfig.conf ||
+|central_whitelist_search_config |central_whitelist_search_config =https://ceramicskate0.github.io/SWELF/examples/Config/ConsoleAppConfig.conf ||
+|output_format|output_format=keyvalue |Choose 1 output option(keyvalue,data,syslogxml,xml,syslog)||
+|output_ips|output_ips=true||
+|output_hashs|output_hashs=true||
+|check_service_up|check_service_up=sysmon|Choose up to 10 services by Service Name to check if they are Running|
+|transport_protocol|transport_protocol=tcp|Options are TCP or UDP||
+|delete_local_log_files_when_done|delete_local_log_files_when_done=true||
+|debug|debug=true||
+|logging_level|logging_level=warning||
 
 ***
 
