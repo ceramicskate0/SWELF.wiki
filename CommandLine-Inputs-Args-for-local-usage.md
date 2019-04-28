@@ -9,37 +9,15 @@ SWELF will only accept command line inputs for certain reasons.
 
 
 ## Commands:
+| Search Command       | Example                                                       | Notes |
+| ---------------------|:------------------------------------------------------------- | :-----|
+| -EVTX_File           |-EVTX_File  C:\..\..\evtx.evtx              |  Filepath to EVTX file|
+| -Output_CSV       |-Output_CSV C:\..\..\Fileoutput.csv             | Output matching logs as CSV.If no file path provided it will output in CWD |
+| -Dissolve   |-Dissolve | Try to Disolve app when its complete |
+| -Search_Terms             |-Search_Terms C:\..\..\                    | FileMust be the same as Search.txt when app is installed |
+| -Find          | -Find SEARCHTERM                                                           | Search EVTX file for the single SEARCHTERM|
+|-Evtx_folder   |-Evtx_folder C:\..\..\folername\ |Sysmon and Security Log Only|Reads all .evtx files in the directory provided
 
-
-**-EVTX_File** C:\..\..\evtx.evtx
-
-     Filepath to EVTX file
-
-**-Output_CSV** C:\..\..\Fileoutput.csv
-
-     Output Matchs as CSV
-
-     If no file path provided it will output in CWD
-
-**-Dissolve**
-
-     Try to Disolve app when its complete
-
-**-Search_Terms** C:\..\..\ [Search.txt](https://github.com/ceramicskate0/SWELF/wiki/%5CLog_Searchs%5CSearch.txt-(SWELF-SEARCH-FILE))
-
-     FileMust be the same as Search.txt when app is installed
-
-**-Find SEARCHTERM**
-
-    Search EVTX file for the single SEARCHTERM
-
-**-Help**
-
-     Display this menu
-
-**-Evtx_folder** C:\..\..\folername\ (Available in version 0.3.1.0 and later)
-
-    Reads all .evtx files in the directory provided
 
 ## Example:
 SWELF.exe -EVTX_File C:\Filepath\SuspiciousWindowsEvntLog.evtx -OutputCSV Findings.csv -Search_Terms C:\Filepath\Search.txt
