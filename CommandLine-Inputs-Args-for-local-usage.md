@@ -11,12 +11,12 @@ SWELF will only accept command line inputs for certain reasons.
 ## Commands:
 | Search Command       | Example                                                       | Notes |
 | ---------------------|:------------------------------------------------------------- | :-----|
-| -EVTX_File           |-EVTX_File  C:\..\..\evtx.evtx   |  Filepath to EVTX file|
-| -Output_CSV       |-Output_CSV C:\..\..\Fileoutput.csv | Output matching logs as CSV.If no file path provided it will output in CWD |
+| -EVTX_File |-EVTX_File  C:\..\..\evtx.evtx   |  Filepath to EVTX file|
+| -Output_CSV |-Output_CSV C:\..\..\Fileoutput.csv | Output matching logs as CSV. If no file path provided it will output in CWD |
 | -Dissolve   | -Dissolve | Try to Disolve app when its complete |
-| -Search_Terms             | -Search_Terms C:\Searchs.txt                  | FileMust be the same as Search.txt when app is installed |
-| -Find          | -Find SEARCHTERM                                                           | Search EVTX file for the single SEARCHTERM|
-|-Evtx_folder   |-Evtx_folder C:\..\..\folername\ |Sysmon and Security Log Only|Reads all .evtx files in the directory provided
+| -Search_Terms | -Search_Terms C:\Searchs.txt| FileMust be the same as Search.txt when app is installed |
+| -Find  | -Find SEARCHTERM | Search EVTX file for the single SEARCHTERM|
+|-Evtx_folder|-Evtx_folder C:\..\..\folername\ |Sysmon and Security Log Only|Reads all .evtx files in the directory provided
 
 
 ## Example:
