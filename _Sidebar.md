@@ -20,10 +20,10 @@
   * Extras
     * [Helpful-or-Useful-External-Tools-Information](https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Tools-Information)
     * [SWELF-Central-Configuration](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Central-Configuration)
-  *SWELF Development
+  * [SWELF Logging](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Design)
+    * [Errors](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Errors-Listed-and-Explained)
+  * SWELF Development
     * [App-Config-Restrictions](https://github.com/ceramicskate0/SWELF/wiki/App-Config-Restrictions)
     * [Contribute](https://github.com/ceramicskate0/SWELF/wiki/Issues-or-Contribution)
     * [SWELF-Testing](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Testing)
     * [Building SWELF Plugins](https://github.com/ceramicskate0/SWELF/wiki/Plugins)
-  * [SWELF Logging](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Design)
-    * [Errors](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Errors-Listed-and-Explained)
