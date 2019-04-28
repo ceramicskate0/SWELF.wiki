@@ -11,7 +11,7 @@
 
 ## [Developer Example Config Located here:](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
 
-> All commands in format required Below:
+## All commands in format required Below:
 
 | Search Command       | Example                                                       | Notes |
 | ---------------------|:------------------------------------------------------------- | :-----|
