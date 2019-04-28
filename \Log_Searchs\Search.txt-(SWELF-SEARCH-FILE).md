@@ -11,6 +11,15 @@
 # General Searching:
 > Any combination of the following as long as they are in order. 
 
+| Search Command| Example       | Notes |
+| ------------- |:-------------:| -----:|
+| count    | right-aligned | $1600 |
+| logging_level     | centered      |   $12 |
+| eventdata_length | are neat      |    $1 |
+| eventdata_length | are neat      |    $1 |
+| eventdata_length | are neat      |    $1 |
+| eventdata_length | are neat      |    $1 |
+| eventdata_length | are neat      |    $1 |
 > All commands in format required Below:
 
 > [Example Config](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
