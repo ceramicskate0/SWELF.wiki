@@ -22,7 +22,7 @@
     * [SWELF-Central-Configuration](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Central-Configuration)
   * [SWELF Logging](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Errors-Listed-and-Explained)
     * [Errors](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Event-ID's)
-  * [SWELF Development] (https://github.com/ceramicskate0/SWELF/wiki/SWELF-Design)
+  * [SWELF Development](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Design)
     * [App-Config-Restrictions](https://github.com/ceramicskate0/SWELF/wiki/App-Config-Restrictions)
     * [Contribute](https://github.com/ceramicskate0/SWELF/wiki/Issues-or-Contribution)
     * [SWELF-Testing](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Testing)
