@@ -4,29 +4,28 @@
 
 ## Searching Syntax:
 - ~ is "Tilde Char".
+
 - App only needs {Search Commands in v 0.1.0.9}/{Search Term} to run. But the more details you provide the better the search. 
 
 - {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde Char" {EventLogName} "Tilde Char" {EventID}
 
-# General Searching:
+## [Example Config Located here:](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
 
 > All commands in format required Below:
 
 | Search Command       | Example                                                       | Notes |
-| ---------------------|:-------------------------------------------------------------:| -----:|
+| ---------------------|:------------------------------------------------------------- | :-----|
 | count:               |count:{string to find}:{Min num of occurances}                 | |
 | logging_level:       |log_level: {Log Severity Level} ~ EventLog Name ~              | |
 | eventdata_length:    |eventdata_length:{Min num of occurances}                       | |
 | regex:               |regex:{Create your own Regular Expression}                     | |
 | not_in_log:          |                                                               | |
-| commandline_count:   |commandline_count:{Key Phrase/Word}:{Min num of occurances}    | |
-| commandline_contains:|commandline_contains:{Key Phrase/Word}:{Min num of occurances} | |
-| commandline_length:  |commandline_length:{Min num of occurances}                     | |
-| network_connect:     |                                                               | |
-| search_multipl:e     |search_multiple: thing1 ` thing2 ~ EventLogName(Not required) ~ EventID(Not required)| |
+| commandline_count:   |commandline_count:{Key Phrase/Word}:{Min num of occurances}    |Sysmon and Security Log Only|
+| commandline_contains:|commandline_contains:{Key Phrase/Word}:{Min num of occurances} |Sysmon and Security Log Only|
+| commandline_length:  |commandline_length:{Min num of occurances}                     |Sysmon and Security Log Only|
+| network_connect:     |                                                               |Sysmon Only|
+| search_multiple:     |search_multiple: thing1 ` thing2 ~ EventLogName(Not required) ~ EventID(Not required)| |
 
-
-## [Example Config:](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
 
 **example:** eventdata_length:200  
  
