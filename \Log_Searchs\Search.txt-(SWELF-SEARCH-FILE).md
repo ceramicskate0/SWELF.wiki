@@ -9,7 +9,7 @@
 
 - {Term or statement to search for}{Search Commands in v 0.1.1.0} "Tilde Char" {EventLogName} "Tilde Char" {EventID}
 
-## [Example Config Located here:](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
+## [Developer Example Config Located here:](https://github.com/ceramicskate0/SWELF/blob/master/examples/Log_Searchs/Searchs.txt)
 
 > All commands in format required Below:
 
@@ -26,6 +26,7 @@
 | network_connect:     |                                                               |Sysmon Only|
 | search_multiple:     |search_multiple: thing1 ` thing2 ~ EventLogName(Not required) ~ EventID(Not required)| |
 
+## Examples:
 
 **example:** eventdata_length:200  
  
