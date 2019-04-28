@@ -1,7 +1,6 @@
   * [Home](https://github.com/ceramicskate0/SWELF/wiki)
   * [Knowledge Base](https://github.com/ceramicskate0/SWELF/wiki/Knowledge-Base-Stuff:)
   * [Configuration](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5C)
-    * [App-Config-Restrictions](https://github.com/ceramicskate0/SWELF/wiki/App-Config-Restrictions)
     * [ConsoleAppConfig.conf](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5CConsoleAppConfig.conf-(SWELF-APP-CONFIG))
     * [DirectoriesToMonirot.conf](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5CDirectoriesToMonitor.conf-(SWELF-LOCAL-LOG-DIRECTORY-MON-LOC))
     * [Eventlog_with_PlaceKeeper.txt](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5CEventlog_with_PlaceKeeper.txt-(SWELF-TRACKER-FILE))
@@ -21,6 +20,8 @@
   * Extras
     * [Helpful-or-Useful-External-Tools-Information](https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Tools-Information)
     * [SWELF-Central-Configuration](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Central-Configuration)
+  *SWELF Development
+    * [App-Config-Restrictions](https://github.com/ceramicskate0/SWELF/wiki/App-Config-Restrictions)
     * [Contribute](https://github.com/ceramicskate0/SWELF/wiki/Issues-or-Contribution)
     * [SWELF-Testing](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Testing)
     * [Building SWELF Plugins](https://github.com/ceramicskate0/SWELF/wiki/Plugins)
