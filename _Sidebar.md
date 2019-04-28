@@ -14,6 +14,7 @@
   * [Usage](https://github.com/ceramicskate0/SWELF/wiki/How-to-Use-SWELF)
     * [Install](https://github.com/ceramicskate0/SWELF/wiki/How-to-'install'-SWELF)
     * [SWELF-Requirements](https://github.com/ceramicskate0/SWELF/wiki/SWELF-Requirements)
+    * [Updating Configs](https://github.com/ceramicskate0/SWELF/wiki/Updating-Configs)
     * [Helpful-or-Useful-External-Tools-Information](https://github.com/ceramicskate0/SWELF/wiki/Helpful-or-Useful-External-Tools-Information)
     * [READ EVTX Files](https://github.com/ceramicskate0/SWELF/wiki/CommandLine-Inputs-Args-for-local-usage)
     * [How-to-Execute-SWELF](https://github.com/ceramicskate0/SWELF/wiki/How-to-Execute-SWELF)
