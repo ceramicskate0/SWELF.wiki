@@ -9,3 +9,6 @@
 * SWELF_WARNING_EVTID = 997
 * SWELF_Error_EVTID = 998
 * SWELF_FailureAudit_EVTID = 999
+
+**Eventlog that contain SWELF errors.**
+* SWELF Errors can also be found in the application eventlog ID=1026 source=.Net Runtime and contains "Application: SWELF.exe" in the event data.
