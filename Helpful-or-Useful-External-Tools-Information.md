@@ -78,3 +78,5 @@ REF: https://github.com/palantir/windows-event-forwarding/tree/master/AutorunsTo
 * [Red Team Tricks Central](https://attack.mitre.org/wiki/Technique_Matrix)
 
 * [Video to Setup HELK (4/2019) AND setup advanced Windows Logging](https://www.youtube.com/watch?v=C2cgvpN44is)
+
+* [Enable Detailed DNS Logging](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/dn800669(v=ws.11))
