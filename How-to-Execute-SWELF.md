@@ -12,7 +12,7 @@ Want to know how See [The Docs:](https://github.com/ceramicskate0/SWELF/wiki/Kno
 ## Using as a EVTX Analyzer. (Locally As Commandline)
 See [The Docs:](https://github.com/ceramicskate0/SWELF/wiki/CommandLine-Inputs-Args-for-local-usage)
 
-**Other:**
+# Other Ideas
 
 3. Well if im being totally honest. If you want to not use scheduled tasks to run SWELF thats ok. If it the first time run for the app on any machine then execute it once. It will run just enough to setup requirements and defaults. It will now be ready to run normally. CONFIGURE IT via the locally created text files and your good to go. However you do this is up to you. PSremoting,wmi,etc...
 
