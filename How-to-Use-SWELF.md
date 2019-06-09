@@ -4,7 +4,7 @@
 
 **NOTES:**
 
-> SWELF will need the files in the [Knowledgebase](https://github.com/ceramicskate0/SWELF/wiki/Knowledge-Base-Stuff:) in order to run. The files must be in the correct spot. 
+SWELF will need the files in the [Knowledgebase](https://github.com/ceramicskate0/SWELF/wiki/Knowledge-Base-Stuff:) in order to run. The files must be in the correct spot. 
 
 If they are not SWELF will make default configs for you to edit. 
 
