@@ -19,7 +19,7 @@
 | logging_level:       |log_level: {Log Severity Level} ~ EventLog Name ~              | |
 | eventdata_length:    |eventdata_length:{Min num of occurances}                       | |
 | regex:               |regex:{Create your own Regular Expression}                     | |
-| not_in_log:          |                                                               | |
+| not_in_log:          |not_in_log:thing1'thing2'etc~ EventLog Name ~ EventID                                              |This now works logically like !search_multiple in version 0.5.0.2 and later|
 | commandline_count:   |commandline_count:{Key Phrase/Word}:{Min num of occurances}    |Sysmon and Security Log Only|
 | commandline_contains:|commandline_contains:{Key Phrase/Word}:{Min num of occurances} |Sysmon and Security Log Only|
 | commandline_length:  |commandline_length:{Min num of occurances}                     |Sysmon and Security Log Only|
