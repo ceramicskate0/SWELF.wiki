@@ -1,5 +1,5 @@
   * [Home](https://github.com/ceramicskate0/SWELF/wiki)
-  * [How it Works]
+  * [How it Works](https://github.com/ceramicskate0/SWELF/wiki/How-SWELF-Works)
   * [Knowledge Base](https://github.com/ceramicskate0/SWELF/wiki/Knowledge-Base-Stuff:)
   * [Configuration](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5C)
     * [ConsoleAppConfig.conf](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5CConsoleAppConfig.conf-(SWELF-APP-CONFIG))
