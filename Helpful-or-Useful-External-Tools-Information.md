@@ -71,7 +71,7 @@ REF: https://github.com/palantir/windows-event-forwarding/tree/master/AutorunsTo
 
 * [Enable AMSI Eventlogging](https://gist.github.com/mattifestation/dfdd41e5020f4286e9b6486545abc359)
 
-* [Living of the Land repo](https://github.com/api0cradle/LOLBAS)
+* [Living of the Land repo](https://github.com/LOLBAS-Project/LOLBAS)
 
 * [Testing and Reference repo](https://github.com/redcanaryco/atomic-red-team)
 
