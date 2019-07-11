@@ -7,8 +7,15 @@
      SWELFs tracking file.
 
 ### Syntax:
+     **Logname** '=' **EventID Number** 
 
-**Logname** '=' **EventID Number** (if 1st run '1' can be used) WARNING: Only change to number if you wish to have app rescan logs from beginning.
+| Event Log Name| Index Value|
+| ------------------|:----------------------|
+| Example Event Log Name|1|
+
+- 1st run '1' can be used
+
+- WARNING: Only change to number if you wish to have app rescan logs from beginning.
 
 ### NOTE:
 
