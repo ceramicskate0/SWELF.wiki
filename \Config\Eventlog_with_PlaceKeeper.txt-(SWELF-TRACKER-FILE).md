@@ -8,7 +8,7 @@
      SWELFs tracking file.
 
 ### Syntax:
-     **Logname** '=' **EventID Number** 
+     Logname '=' EventID Number
 
 | Event Log Name| Index Value|
 | ------------------|:----------------------|
