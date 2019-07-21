@@ -64,7 +64,16 @@ REF: https://github.com/ceramicskate0/App_to_Fire_Balloon_Tip_on_passed_CMD_Args
 
 REF: https://github.com/palantir/windows-event-forwarding/tree/master/AutorunsToWinEventLog
 
-
+## **SWELF RESET Script**
+``` batch
+@echo off
+set /p SWELFFilePath= "Please enter the folder path that SWELF resides at (ie C:\SWELF) :" 
+reg delete HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\SWELF /f
+del %SWELFFilePath%\Config
+del %SWELFFilePath%\Log_Searchs
+del %SWELFFilePath%\Plugins
+del %SWELFFilePath%\SWELF_Logs
+```
 # **References on where to start finding what to hunt for (Searchs.txt):**
 
 ### Help/starting place for Log Hunting
