@@ -25,7 +25,7 @@
 
 ## Security related Configuration:
 - SWELF's running directory should be under Folder access control or Ransomware Protection (Windows 10) and the exception should then be made for SWELF.exe. This can be done through Windows Defender.
-- While not required it is highly encourage to add SWELF to you exploit protection software or EMET. Published guidance will be available soon when security testing takes place after 0.5.0.0 release is public.
+- While not required it is highly encourage to add SWELF to you exploit protection software or EMET. Published guidance [HERE](https://github.com/ceramicskate0/SWELF/blob/master/Extras/SWELF_Exloit_Protection_Settings.xml)
 - Do not exempt from AV. But its not signed yet so keep that in mind when you see alerts for it from reputation engines (its not widely used). 
 
 ## Current Testing
