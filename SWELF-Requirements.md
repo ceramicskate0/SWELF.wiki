@@ -3,10 +3,10 @@
 1. .Net 4.5.2 or newer
 
 ## Execution Requirements:
-- Requires local admin rights for proper function (local admin is recommended and needed to read eventlog and do other configuration things)      
-- SWELF will not require network rights (unless you want to forward logs)
+- Requires local admin rights for proper function (local admin is recommended and needed to read eventlog and do other configuration things)(SWELF DOES NOT NEED DOMAIN ANYTHING)      
+- SWELF will not require ability to connect to a network by default (unless you want to forward logs)
 - SWELF will not require domain anything. (unless run as domain account (DONT DO IT))
-- Execution of application by trigger in OS (reg,scheduled task, almost anything in autoruns really)
+- Execution of application by trigger in OS (reg, scheduled task, almost anything in autoruns really)
 - Send Log data over 514/UDP (by default) or to IP:port in config file you specify.
 - Read from disk and any location on local machine you want it to.
 - App will read configured event logs and write its own eventlogs  
