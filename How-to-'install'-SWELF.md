@@ -10,5 +10,6 @@ Configuration:
 - [Search.txt](https://github.com/ceramicskate0/SWELF/wiki/%5CLog_Searchs%5CSearch.txt-(SWELF-SEARCH-FILE)) is what the app will use to search log files to find what you want.
 - [ConsoleAppConfig.conf](https://github.com/ceramicskate0/SWELF/wiki/%5CConfig%5CConsoleAppConfig.conf-(SWELF-APP-CONFIG)) will tell SWLF what to do with the logs it finds.
 
-4. App has not visual output so any errors it has will be logged to its "SWELF_Logs" folder into a log file and/or its own Windows Eventlog. (The app will manage the max size of the local text log file, which varies based on drive size for the drive the app is in)
+**NOTES:**
+- App has no visual output so any errors it has will be logged to its "SWELF_Logs" folder into a log file and/or its own Windows Eventlog. (The app will manage the max size of the local text log file, which varies based on drive size for the drive the app is in)
 
