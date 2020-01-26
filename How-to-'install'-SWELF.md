@@ -4,7 +4,7 @@
 3. Run SWELF Several times and check your windows event logs for any issues SWELF is having.
 4. Once you start seeing SWELF recording other event logs to its own setup SWELF to run as you want it to. Some Ideas can be found [HERE](https://github.com/ceramicskate0/SWELF/wiki/How-to-Execute-SWELF)
 
-Configuration:
+**Configuration:**
 - App will make files it needs, but you can do this as well.
 - Once the app has the files it needs the user (you) modifies the config files ConsoleAppConfig.conf and Search.txt.
 - [Search.txt](https://github.com/ceramicskate0/SWELF/wiki/%5CLog_Searchs%5CSearch.txt-(SWELF-SEARCH-FILE)) is what the app will use to search log files to find what you want.
