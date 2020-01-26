@@ -50,4 +50,4 @@
 
 **example** network_connect:443:powershell
 
-(Only works for Sysmon and Windows Powershell Logs)
+(Only works for Sysmon)
