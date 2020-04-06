@@ -1,4 +1,4 @@
-None of the projects below have i created or maintain.
+None of the projects below have i created or maintain. Please note that as of 2019 my research in this area has stopped.
 
 ## **SYSMON:**
 * If your using [SYSMON](https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon) (Highly recommended) and want a starting point for a config file there is a 1 size fits all config file at https://github.com/SwiftOnSecurity/sysmon-config. This will further reduce logs created and sent to SIEM. My fork attempts to take mostly whitelist approach link here https://github.com/ceramicskate0/sysmon-config. Here is information on sysmon https://docs.microsoft.com/en-us/sysinternals/downloads/sysmon
