@@ -1,6 +1,6 @@
 # Eventlog_with_PlaceKeeper.txt (DEPRECATED AS OF 0.6.0.0)
 
-#NOTE:
+# NOTE:
 ## AS OF 0.6.0.0 THIS FILE NO LONGER IS USED.
 
 ### **!!VERY IMPORTANT!!**
