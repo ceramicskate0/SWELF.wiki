@@ -23,6 +23,7 @@
 |delete_local_log_files_when_done|delete_local_log_files_when_done=true||
 |debug|debug=true||
 |logging_level|logging_level=warning||
+|parse_sysmon_logs|parse_sysmon_logs=true|Parses Sysmon Logs when sending logs|
 
 ***
 
